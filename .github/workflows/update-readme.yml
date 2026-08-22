@@ -2,7 +2,7 @@ name: Update README and Deploy to Pages
 
 on:
   push:
-    branches: [main, workflow-version-bump] # Pushes only to main branch
+    branches: [main] # Pushes only to main branch
     paths:
       - 'data.json'                           # Metadata file
       - 'closed_opportunities.json'
@@ -37,6 +37,7 @@ jobs:
         uses: astral-sh/setup-uv@v8.0.0
         with:
           python-version: '3.12'
+          enable-cache: false
 
       - name: Generate README files
         run: uv run generate_readme.py
