@@ -6,131 +6,164 @@ layout: default
 A comprehensive list of opportunities for students/professionals in UAE as well as global/international programs. Includes fellowships, volunteer programs, certificates and more! Most of these opportunities are free and/or global <3
 
 > [!NOTE]
-> P.S Not all opportunities are publicly declared with application forms.</br>
+> P.S Not all opportunities are publicly declared with application forms.<br>
 > If you're really interested or passionate about working with someone/or on some topic, all you need is an email!
 > Create your own opportunities ✨
- 
+
 > [!IMPORTANT]
-> Always verify if there are any fees to enroll/participate**</sub>
+> Always verify if there are any fees to enroll/participate.
 
-**📚 [View Closed Opportunities Archive →](CLOSED.md)**
-
----
-
-### Browse Opportunities by Category
-
-🤝 **[Volunteer](#volunteer)**  
-💼 **[Jobs / Internships / Fellowships](#jobs--internships--fellowships)**  
-🎓 **[Certificates](#certificates)**  
-🔎 **[Research](#research)**  
-🧩 **[Competitions](#competitions)**  
-💎 **[Education Resources](#education-resources)**  
-🌐 **[People/Communities/Job Boards](#peoplecommunitiesjob-boards)**  
+**➕ [Submit an opportunity](https://github.com/SaadiyahCodes/uae-intl-opportunities/issues/new?template=submit-opportunity.yml)** | **📚 [View Closed Opportunities Archive →](CLOSED.md)**
 
 ---
 
 <!-- AUTO-GENERATED-TABLES-START -->
 
-## Volunteer
+**Level guide:** 🟢 High school · 🟡 Early university · 🟠 Advanced uni / recent grad · 🔴 Professional
 
-| Name | Field | Location | Age Category | Deadline |
-| ------- | ------- | ------- | ------- | ------- |
-| [Art Dubai 2026 Volunteer](https://docs.google.com/presentation/d/1u9nQXo8jfC26qjg9JRVb-gz-3nUdhv90uMKVcz7yX5c/edit?slide=id.g2e1c14f6cee_0_0#slide=id.g2e1c14f6cee_0_0) | Art / Media / Communication | Dubai | Depends on Volunteer role | NA (Event runs 15-19 April) |  
-| [DataKind](https://www.datakind.org/) | Data Science / AI for Social Good | Global (Remote + Chapters) | All | Rolling |  
-| [AI for Good – Young AI Leaders Community](https://aiforgood.itu.int/) | AI / Technology / SDGs | Global | Youth (18–30 typical) | Rolling |  
-| [PRME Students (UN)](https://www.unprme.org/prme-students/) | Sustainability / SDGs / Business | Global | University Students | Rolling |  
-| [Global Shapers Community](https://www.globalshapers.org/) | Leadership / Policy / Impact | Global (City-based hubs) | All | Rolling (Hub-dependent) |  
-| [Develop for Good](https://www.developforgood.org/) | Software Development / Nonprofit Tech | Remote | University Students/Recent Grads | Rolling |  
-| [Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com/) | Open Source / Software Engineering | Global (Remote) | 18+ | March 16-31 |  
-| [Volunteers.ae](https://www.volunteers.ae/) | Community Volunteering | UAE | All | Rolling |  
+_25 active opportunities. Open a folder below to browse by field._
 
----
+## Browse by field
 
-## Jobs / Internships / Fellowships
+<details markdown="1">
+<summary><b>💻 Tech/AI</b> (17)</summary>
 
-| Name | Field | Location | Age Category | Deadline |
-| ------- | ------- | ------- | ------- | ------- |
-| [AI4ALL Ignite Summer 2026](https://ai-4-all.org/ai4all-ignite/) | AI/ML | Virtual/Global | University Students | April 13 2026 |  
-| [ADIA Lab Internships](https://jobs.adia.ae/_/j/68F3B45AD3/) | Data Science/ML/AI/HPC | UAE | University/Recent grad | April 3 2026 |  
-| [WILD Fellowship](https://www.wildleadershipforum.com/2026wildfellow) | Leadership Development/Humanitarian | Virtual/Global | Women at any career stage | 31 March 2026 |  
-| [Hala Youth Ambassador](https://docs.google.com/forms/d/e/1FAIpQLScKcVoQECPIKDLMf0VYVi04jy1nHcOorWVW3pry6mvo9ykgKg/viewform) | Outreach / Events | UAE | University/Recent grad | N/A |  
-| [LunarTech Apprentice Program](https://www.lunartech.ai/our-careers) | Multiple Fields | Global | 18+ | N/A |  
-| [Kode With Klossy](https://www.kodewithklossy.com/camp) | Computer Science | Remote/Onsite | 13-18 | TBD (Spring 2026) |  
-| [42 Abu Dhabi Bootcamp](https://42abudhabi.ae/) | Computer Science | Abu Dhabi | NA | Rolling |  
-| [Gigs - Home from College](https://www.homefromcollege.com/gigs) | Marketing/Product/Others | Remote/Global | NA | Rolling |  
-| [Mentor Me Collective - Grow With Google](https://www.mentormecollective.org/grow-with-google) | CS / Data / IT / Cybersecurity / Project Mgt / UX | Remote/Global | NA | Rolling |  
-| [Cercli (YC23) is Hiring](https://careers.cercli.com/cercli) | SWE / Sales / Customer Service / Payroll Specialist | Dubai | NA | Rolling |  
+| Name | Level | Type | Cost | Location | Deadline |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| [42 Abu Dhabi Bootcamp](https://42abudhabi.ae/) | 🟡🟠🔴 | Fellowship / Program | — | Abu Dhabi | Rolling |
+| [AI for Good – Young AI Leaders Community](https://aiforgood.itu.int/) | 🟡🟠<br><sub>Youth (18–30 typical)</sub> | Volunteer | — | Global | Rolling |
+| [AI Nation - Afaaq [AWS Upskilling Program]](https://www.ea.ae/ai-nation-afaaq-program) | 🟡🟠🔴 | Certificate / Course | — | Online | Rolling |
+| [AI Safety Courses (+ Volunteer Projects)](https://www.aisafety.com/self-study) | 🟡🟠🔴 | Certificate / Course | — | Online | Rolling |
+| [AWS Cloud Practitioner Essentials](https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/) | 🟡🟠🔴 | Certificate / Course | — | Online | Rolling |
+| [Build with K2 Think V2 - Monthly Challenge](https://build.k2think.ai/) | 🟡🟠🔴 | Competition | — | Global/UAE | Rolling<br><sub>First deadline - March 10</sub> |
+| [Cercli (YC23) is Hiring](https://careers.cercli.com/cercli) | 🟠🔴 | Job / Internship | — | Dubai | Rolling |
+| [DataKind](https://www.datakind.org/) | 🟡🟠🔴 | Volunteer | — | Global (Remote + Chapters) | Rolling |
+| [Develop for Good](https://www.developforgood.org/) | 🟡<br><sub>University Students/Recent Grads</sub> | Volunteer | — | Remote | Rolling |
+| [Free Certified in Cybersecurity by ISC2](https://www.isc2.org/landing/1mcc) | 🟡🟠🔴 | Certificate / Course | Free | Online | Rolling |
+| [Free Cybersecurity Courses \| ECCouncil](https://www.eccouncil.org/cybersecurity-exchange/cyber-novice/free-cybersecurity-courses-beginners/) | 🟢🟡🟠 | Certificate / Course | Free | Online | Rolling |
+| [Free Microsoft Training for Students](https://learn.microsoft.com/en-us/training/student-hub/certifications) | 🟡🟠 | Certificate / Course | Free | Online | Rolling |
+| [Harvard's CS50 Python](https://cs50.harvard.edu/python/) | 🟢🟡🟠 | Certificate / Course | — | Online | Rolling |
+| [Introduction to Security Principles in Cloud Computing](https://www.skills.google/course_templates/1300?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=73599633) | 🟡🟠🔴 | Certificate / Course | — | Online | Rolling |
+| [Kode With Klossy](https://www.kodewithklossy.com/camp) | 🟢<br><sub>13-18</sub> | Fellowship / Program | — | Remote/Onsite | TBD (Spring 2026) |
+| [LabLab.ai Hackathons](https://lablab.ai/) | 🟡🟠🔴 | Competition | — | UAE/Virtual | Rolling |
+| [Mentor Me Collective - Grow With Google](https://www.mentormecollective.org/grow-with-google) | 🟡🟠🔴 | Fellowship / Program | — | Remote/Global | Rolling |
 
----
+</details>
 
-## Certificates
+<details markdown="1">
+<summary><b>🧭 Product</b> (2)</summary>
 
-| Name | Field |
-| ------- | ------- |
-| [AI Nation - Afaaq [AWS Upskilling Program]](https://www.ea.ae/ai-nation-afaaq-program) | Cloud / AI / CS |  
-| [AWS Cloud Practitioner Essentials](https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/) | Cloud Computing |  
-| [Harvard's CS50 Python](https://cs50.harvard.edu/python/) | Computer Science |  
-| [AI Safety Courses (+ Volunteer Projects)](https://www.aisafety.com/self-study) | AI Safety / Ethics / CS / Policy |  
-| [Free Microsoft Training for Students](https://learn.microsoft.com/en-us/training/student-hub/certifications) | Cloud / CS / AI |  
-| [Free Certified in Cybersecurity by ISC2](https://www.isc2.org/landing/1mcc) | Cybersecurity |  
-| [Free Cybersecurity Courses \| ECCouncil](https://www.eccouncil.org/cybersecurity-exchange/cyber-novice/free-cybersecurity-courses-beginners/) | Cybersecurity |  
-| [Introduction to Security Principles in Cloud Computing](https://www.skills.google/course_templates/1300?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=73599633) | Cybersecurity / Cloud Computing |  
+| Name | Level | Type | Cost | Location | Deadline |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| [Gigs - Home from College](https://www.homefromcollege.com/gigs) | 🟡🟠 | Job / Internship | — | Remote/Global | Rolling |
+| [Mentor Me Collective - Grow With Google](https://www.mentormecollective.org/grow-with-google) | 🟡🟠🔴 | Fellowship / Program | — | Remote/Global | Rolling |
 
----
+</details>
 
-## Research
+<details markdown="1">
+<summary><b>💼 Finance/Business</b> (2)</summary>
 
-| Name | Field | Location | Age Category | Deadline |
-| ------- | ------- | ------- | ------- | ------- |
-| [ResearchGirl](https://www.researchgirl.org/independent-research) | STEM | Remote | High School & Undergraduate | NA (Runs May-Apr) |  
-| [Undergraduate Research & Innovation Competition - Abu Dhabi University](https://www.adu.ac.ae/uric) | Multiple Fields | Abu Dhabi, UAE | Undergraduate | 8 March [Closed, but runs annually] |  
-| [MBZUAI Undergraduate Research Internship (UGRIP)](https://mbzuai.ac.ae/ugrip/) | CS / Computer Vision / ML / NLP / Robotics | Abu Dhabi, UAE | Undergraduate | 26 February [Closed, but runs annually] |  
-| [NYUAD Summer Undergraduate Research Program](https://nyuad.nyu.edu/en/academics/undergraduate/visiting-students/visiting-undergraduate-research.html#tab-4-interdisciplinary-) | Humanities / Engineering / Science / Multiple | Abu Dhabi, UAE | Undergraduate | 27 February [Closed, but runs annually] |  
+| Name | Level | Type | Cost | Location | Deadline |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| [Cercli (YC23) is Hiring](https://careers.cercli.com/cercli) | 🟠🔴 | Job / Internship | — | Dubai | Rolling |
+| [PRME Students (UN)](https://www.unprme.org/prme-students/) | 🟡🟠<br><sub>University Students</sub> | Volunteer | — | Global | Rolling |
 
----
+</details>
 
-## Competitions
+<details markdown="1">
+<summary><b>🎨 Marketing/Media</b> (3)</summary>
 
-| Name | Field | Location | Age Category | Deadline |
-| ------- | ------- | ------- | ------- | ------- |
-| [Odoo Buildathon](https://docs.google.com/forms/d/e/1FAIpQLSf24sZu2HiIy0W0-07LFZIiuxKSutX1BM2c-yNzjSS4l5mkmg/viewform) | Computer Science/AI/Business | UAE/Virtual | NA | March 27 - April 7 2026 |  
-| [LabLab.ai Hackathons](https://lablab.ai/) | Computer Science | UAE/Virtual | NA | Rolling |  
-| [Build with K2 Think V2 - Monthly Challenge](https://build.k2think.ai/) | CS / AI | Global/UAE | NA | Rolling (First deadline - March 10) |  
+| Name | Level | Type | Cost | Location | Deadline |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| [Art Dubai 2026 Volunteer](https://docs.google.com/presentation/d/1u9nQXo8jfC26qjg9JRVb-gz-3nUdhv90uMKVcz7yX5c/edit?slide=id.g2e1c14f6cee_0_0#slide=id.g2e1c14f6cee_0_0) | 🟡🟠<br><sub>Depends on Volunteer role</sub> | Volunteer | — | Dubai | Usually April<br><sub>Event runs 15-19 April</sub> |
+| [Gigs - Home from College](https://www.homefromcollege.com/gigs) | 🟡🟠 | Job / Internship | — | Remote/Global | Rolling |
+| [Hala Youth Ambassador](https://docs.google.com/forms/d/e/1FAIpQLScKcVoQECPIKDLMf0VYVi04jy1nHcOorWVW3pry6mvo9ykgKg/viewform) | 🟡🟠<br><sub>University/Recent grad</sub> | Job / Internship | — | UAE | No deadline listed |
 
----
+</details>
 
-## Education Resources
+<details markdown="1">
+<summary><b>🏛️ Leadership/Policy</b> (2)</summary>
 
-- [Github Repo: AI Engineering Handbook](https://github.com/DataExpert-io/ai-engineer-handbook): Computer Science/AI  
-- [Microsoft: AI For Beginners](https://microsoft.github.io/AI-For-Beginners/): Computer Science/AI  
-- [Free $100 credits with Azure for Students](https://azure.microsoft.com/en-us/free/students): $100 worth free Microsoft Azure credits  
-- [GitHub Student Developer Pack](https://education.github.com/pack/): collection of free services as part of github student developer pack  
+| Name | Level | Type | Cost | Location | Deadline |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| [AI Safety Courses (+ Volunteer Projects)](https://www.aisafety.com/self-study) | 🟡🟠🔴 | Certificate / Course | — | Online | Rolling |
+| [Global Shapers Community](https://www.globalshapers.org/) | 🟡🟠 | Volunteer | — | Global (City-based hubs) | Rolling<br><sub>Hub-dependent</sub> |
 
----
+</details>
 
-## People/Communities/Job Boards
+<details markdown="1">
+<summary><b>🔬 Science/Health</b> (1)</summary>
 
-- [UAE Research Map](https://uaeresearchmap.ae/challenge): A map of competitions revolving around innovation in the UAE  
-- [Socia](https://www.instagram.com/socia.ae/): Opportunities in the Gulf  
-- [Harsehaj's Substack](https://harsehaj.substack.com/): blogs with 3 opportunities daily (US/global)  
-- [80,000 Hours Job Board](https://jobs.80000hours.org/?int_campaign=primary-navigation): jobs with impact  
-- [Girls on Campus](https://www.instagram.com/girls.on.campus/): posts remote/paid opportunities  
+| Name | Level | Type | Cost | Location | Deadline |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| [ResearchGirl](https://www.researchgirl.org/independent-research) | 🟢🟡<br><sub>High School & Undergraduate</sub> | Research | — | Remote | Runs May-Apr |
 
----
+</details>
+
+<details markdown="1">
+<summary><b>🌱 Sustainability</b> (1)</summary>
+
+| Name | Level | Type | Cost | Location | Deadline |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| [PRME Students (UN)](https://www.unprme.org/prme-students/) | 🟡🟠<br><sub>University Students</sub> | Volunteer | — | Global | Rolling |
+
+</details>
+
+<details markdown="1">
+<summary><b>🤝 Social Impact</b> (5)</summary>
+
+| Name | Level | Type | Cost | Location | Deadline |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| [AI for Good – Young AI Leaders Community](https://aiforgood.itu.int/) | 🟡🟠<br><sub>Youth (18–30 typical)</sub> | Volunteer | — | Global | Rolling |
+| [DataKind](https://www.datakind.org/) | 🟡🟠🔴 | Volunteer | — | Global (Remote + Chapters) | Rolling |
+| [Develop for Good](https://www.developforgood.org/) | 🟡<br><sub>University Students/Recent Grads</sub> | Volunteer | — | Remote | Rolling |
+| [Global Shapers Community](https://www.globalshapers.org/) | 🟡🟠 | Volunteer | — | Global (City-based hubs) | Rolling<br><sub>Hub-dependent</sub> |
+| [Volunteers.ae](https://www.volunteers.ae/) | 🟢🟡🟠🔴 | Volunteer | — | UAE | Rolling |
+
+</details>
+
+<details markdown="1">
+<summary><b>🧩 Multi-field</b> (1)</summary>
+
+| Name | Level | Type | Cost | Location | Deadline |
+| ------- | ------- | ------- | ------- | ------- | ------- |
+| [LunarTech Apprentice Program](https://www.lunartech.ai/our-careers) | 🟡🟠🔴<br><sub>18+</sub> | Job / Internship | — | Global | No deadline listed |
+
+</details>
+
+<details markdown="1">
+<summary><b>💎 Education Resources</b> (4)</summary>
+
+- [Github Repo: AI Engineering Handbook](https://github.com/DataExpert-io/ai-engineer-handbook): Computer Science/AI
+- [Microsoft: AI For Beginners](https://microsoft.github.io/AI-For-Beginners/): Computer Science/AI
+- [Free $100 credits with Azure for Students](https://azure.microsoft.com/en-us/free/students): $100 worth free Microsoft Azure credits
+- [GitHub Student Developer Pack](https://education.github.com/pack/): collection of free services as part of github student developer pack
+
+</details>
+
+<details markdown="1">
+<summary><b>🌐 People / Communities / Job Boards</b> (5)</summary>
+
+- [UAE Research Map](https://uaeresearchmap.ae/challenge): A map of competitions revolving around innovation in the UAE
+- [Socia](https://www.instagram.com/socia.ae/): Opportunities in the Gulf
+- [Harsehaj's Substack](https://harsehaj.substack.com/): blogs with 3 opportunities daily (US/global)
+- [80,000 Hours Job Board](https://jobs.80000hours.org/?int_campaign=primary-navigation): jobs with impact
+- [Girls on Campus](https://www.instagram.com/girls.on.campus/): posts remote/paid opportunities
+
+</details>
 
 <!-- AUTO-GENERATED-TABLES-END -->
 
-
 ### Notes
 
-- "Rolling" = No fixed deadline, apply anytime  
-- Always verify deadlines and eligibility requirements on official websites  
+- "Rolling" = No fixed deadline, apply anytime
+- "Usually March" = no date announced yet, but it has run around that month before
+- Always verify deadlines and eligibility requirements on official websites
 - If a link no longer works, the opportunity may have been closed
 - Check our [Closed Opportunities Archive](CLOSED.md) to see past programs that may run again
 
 ### CONTRIBUTORS
 I'm incredibly grateful to our contributors who enriched this list with exciting opportunities and/or improved the page!
-
 
 - [Muhammad Hamad](https://www.linkedin.com/in/mohammadhamad/)
 

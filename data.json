@@ -110,24 +110,6 @@
       "rolling": true
     },
     {
-      "name": "Google Summer of Code (GSoC)",
-      "url": "https://summerofcode.withgoogle.com/",
-      "fields": [
-        "Tech/AI"
-      ],
-      "levels": [
-        "early-uni",
-        "advanced-uni"
-      ],
-      "type": "Fellowship / Program",
-      "cost": "Stipend",
-      "location": "Global (Remote)",
-      "ageNote": "18+",
-      "deadline": "2026-03-31",
-      "recurring": true,
-      "typicalMonth": "March"
-    },
-    {
       "name": "Volunteers.ae",
       "url": "https://www.volunteers.ae/",
       "fields": [
@@ -144,54 +126,6 @@
       "location": "UAE",
       "deadline": null,
       "rolling": true
-    },
-    {
-      "name": "AI4ALL Ignite Summer 2026",
-      "url": "https://ai-4-all.org/ai4all-ignite/",
-      "fields": [
-        "Tech/AI"
-      ],
-      "levels": [
-        "early-uni"
-      ],
-      "type": "Fellowship / Program",
-      "cost": "Unknown",
-      "location": "Virtual/Global",
-      "ageNote": "University Students",
-      "deadline": "2026-04-13"
-    },
-    {
-      "name": "ADIA Lab Internships",
-      "url": "https://jobs.adia.ae/_/j/68F3B45AD3/",
-      "fields": [
-        "Tech/AI",
-        "Finance/Business"
-      ],
-      "levels": [
-        "advanced-uni"
-      ],
-      "type": "Job / Internship",
-      "cost": "Unknown",
-      "location": "UAE",
-      "ageNote": "University/Recent grad",
-      "deadline": "2026-04-03"
-    },
-    {
-      "name": "WILD Fellowship",
-      "url": "https://www.wildleadershipforum.com/2026wildfellow",
-      "fields": [
-        "Leadership/Policy",
-        "Social Impact"
-      ],
-      "levels": [
-        "advanced-uni",
-        "professional"
-      ],
-      "type": "Fellowship / Program",
-      "cost": "Unknown",
-      "location": "Virtual/Global",
-      "ageNote": "Women at any career stage",
-      "deadline": "2026-03-31"
     },
     {
       "name": "Hala Youth Ambassador",
@@ -466,76 +400,6 @@
       "ageNote": "High School & Undergraduate",
       "deadline": null,
       "deadlineNote": "Runs May-Apr"
-    },
-    {
-      "name": "Undergraduate Research & Innovation Competition - Abu Dhabi University",
-      "url": "https://www.adu.ac.ae/uric",
-      "fields": [
-        "Multi-field"
-      ],
-      "levels": [
-        "early-uni",
-        "advanced-uni"
-      ],
-      "type": "Research",
-      "cost": "Unknown",
-      "location": "Abu Dhabi, UAE",
-      "ageNote": "Undergraduate",
-      "deadline": "2026-03-08",
-      "recurring": true,
-      "typicalMonth": "March"
-    },
-    {
-      "name": "MBZUAI Undergraduate Research Internship (UGRIP)",
-      "url": "https://mbzuai.ac.ae/ugrip/",
-      "fields": [
-        "Tech/AI"
-      ],
-      "levels": [
-        "early-uni",
-        "advanced-uni"
-      ],
-      "type": "Research",
-      "cost": "Unknown",
-      "location": "Abu Dhabi, UAE",
-      "ageNote": "Undergraduate",
-      "deadline": "2026-02-26",
-      "recurring": true,
-      "typicalMonth": "February"
-    },
-    {
-      "name": "NYUAD Summer Undergraduate Research Program",
-      "url": "https://nyuad.nyu.edu/en/academics/undergraduate/visiting-students/visiting-undergraduate-research.html#tab-4-interdisciplinary-",
-      "fields": [
-        "Multi-field"
-      ],
-      "levels": [
-        "early-uni",
-        "advanced-uni"
-      ],
-      "type": "Research",
-      "cost": "Unknown",
-      "location": "Abu Dhabi, UAE",
-      "ageNote": "Undergraduate",
-      "deadline": "2026-02-27",
-      "recurring": true,
-      "typicalMonth": "February"
-    },
-    {
-      "name": "Odoo Buildathon",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf24sZu2HiIy0W0-07LFZIiuxKSutX1BM2c-yNzjSS4l5mkmg/viewform",
-      "fields": [
-        "Tech/AI",
-        "Finance/Business"
-      ],
-      "levels": [
-        "early-uni",
-        "advanced-uni"
-      ],
-      "type": "Competition",
-      "cost": "Unknown",
-      "location": "UAE/Virtual",
-      "deadline": "2026-04-07"
     },
     {
       "name": "LabLab.ai Hackathons",
