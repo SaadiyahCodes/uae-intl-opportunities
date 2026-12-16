@@ -14,6 +14,31 @@ This page contains opportunities that have closed or expired. We keep them here 
 ---
 
 <!-- AUTO-GENERATED-CONTENT-START -->
+
+## 🔁 Runs every year, watch for these
+
+_Sorted by which comes up next._
+
+| Name | Type | Location | Usually around | Last closed |
+| ------- | ------- | ------- | ------- | ------- |
+| [NYUAD Summer Undergraduate Research Program](https://nyuad.nyu.edu/en/academics/undergraduate/visiting-students/visiting-undergraduate-research.html#tab-4-interdisciplinary-) | Research | Abu Dhabi, UAE | February | 2026-02-27 |
+| [MBZUAI Undergraduate Research Internship (UGRIP)](https://mbzuai.ac.ae/ugrip/) | Research | Abu Dhabi, UAE | February | 2026-02-26 |
+| [Google Summer of Code (GSoC)](https://summerofcode.withgoogle.com/) | Fellowship / Program | Global (Remote) | March | 2026-03-31 |
+| [Undergraduate Research & Innovation Competition - Abu Dhabi University](https://www.adu.ac.ae/uric) | Research | Abu Dhabi, UAE | March | 2026-03-08 |
+
+---
+
+## Other closed opportunities
+
+| Name | Type | Location | Last closed |
+| ------- | ------- | ------- | ------- |
+| [AI4ALL Ignite Summer 2026](https://ai-4-all.org/ai4all-ignite/) | Fellowship / Program | Virtual/Global | 2026-04-13 |
+| [Odoo Buildathon](https://docs.google.com/forms/d/e/1FAIpQLSf24sZu2HiIy0W0-07LFZIiuxKSutX1BM2c-yNzjSS4l5mkmg/viewform) | Competition | UAE/Virtual | 2026-04-07 |
+| [ADIA Lab Internships](https://jobs.adia.ae/_/j/68F3B45AD3/) | Job / Internship | UAE | 2026-04-03 |
+| [WILD Fellowship](https://www.wildleadershipforum.com/2026wildfellow) | Fellowship / Program | Virtual/Global | 2026-03-31 |
+| [MBRSIC CleanTech Hackathon](https://www.mbrsic.ae/en/join-us/cleantech-hackathon-2026) | Competition | UAE | 2026-03-17 |
+| [FemTech Hackathon](https://schools.expocitydubai.com/en/femtech-hackathon-2026/) | Competition | Dubai, UAE | 2026-03-06 |
+
 <!-- AUTO-GENERATED-CONTENT-END -->
 
 ### Notes
@@ -23,15 +48,3 @@ This page contains opportunities that have closed or expired. We keep them here 
 - Many programs run annually - set a reminder to apply next year!
 
 **[← Back to Active Opportunities](README.md)**
-
-## Competitions
-
-| Name | Field | Location | Deadline | Closed |
-| ------- | ------- | ------- | ------- | ------- |
-| [MBRSIC CleanTech Hackathon](https://www.mbrsic.ae/en/join-us/cleantech-hackathon-2026) | Sustainability/Energy/AI | UAE | 17 March | 2026-03-17 |  
-| [MBRSIC CleanTech Hackathon](https://www.mbrsic.ae/en/join-us/cleantech-hackathon-2026) | Sustainability/Energy/AI | UAE | 17 March | 2026-03-17 |  
-| [FemTech Hackathon](https://schools.expocitydubai.com/en/femtech-hackathon-2026/) | Science/Health/Innovation | Dubai, UAE | 6 March | 2026-03-06 |  
-| [FemTech Hackathon](https://schools.expocitydubai.com/en/femtech-hackathon-2026/#msdynmkt_trackingcontext=0544e260-0bab-4e44-83eb-fe2dec920100) | Science/Health/Innovation | Dubai, UAE | 6 March | 2026-03-06 |  
-
----
-
