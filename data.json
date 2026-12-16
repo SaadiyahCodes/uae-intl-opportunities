@@ -1,257 +1,578 @@
 {
-  "closingSoon": [],
-  "categories": {
-    "Volunteer": [
-      {
-        "name": "Art Dubai 2026 Volunteer",
-        "url": "https://docs.google.com/presentation/d/1u9nQXo8jfC26qjg9JRVb-gz-3nUdhv90uMKVcz7yX5c/edit?slide=id.g2e1c14f6cee_0_0#slide=id.g2e1c14f6cee_0_0",
-        "field": "Art / Media / Communication",
-        "location": "Dubai",
-        "ageCategory": "Depends on Volunteer role",
-        "deadline": "NA (Event runs 15-19 April)"
-      },
-      {
-        "name": "DataKind",
-        "url": "https://www.datakind.org/",
-        "field": "Data Science / AI for Social Good",
-        "location": "Global (Remote + Chapters)",
-        "ageCategory": "All",
-        "deadline": "Rolling"
-      },
-      {
-        "name": "AI for Good – Young AI Leaders Community",
-        "url": "https://aiforgood.itu.int/",
-        "field": "AI / Technology / SDGs",
-        "location": "Global",
-        "ageCategory": "Youth (18–30 typical)",
-        "deadline": "Rolling"
-      },
-      {
-        "name": "PRME Students (UN)",
-        "url": "https://www.unprme.org/prme-students/",
-        "field": "Sustainability / SDGs / Business",
-        "location": "Global",
-        "ageCategory": "University Students",
-        "deadline": "Rolling"
-      },
-      {
-        "name": "Global Shapers Community",
-        "url": "https://www.globalshapers.org/",
-        "field": "Leadership / Policy / Impact",
-        "location": "Global (City-based hubs)",
-        "ageCategory": "All",
-        "deadline": "Rolling (Hub-dependent)"
-      },
-      {
-        "name": "Develop for Good",
-        "url": "https://www.developforgood.org/",
-        "field": "Software Development / Nonprofit Tech",
-        "location": "Remote",
-        "ageCategory": "University Students/Recent Grads",
-        "deadline": "Rolling"
-      },
-      {
-        "name": "Google Summer of Code (GSoC)",
-        "url": "https://summerofcode.withgoogle.com/",
-        "field": "Open Source / Software Engineering",
-        "location": "Global (Remote)",
-        "ageCategory": "18+",
-        "deadline": "March 16-31"
-      },
-      {
-        "name": "Volunteers.ae",
-        "url": "https://www.volunteers.ae/",
-        "field": "Community Volunteering",
-        "location": "UAE",
-        "ageCategory": "All",
-        "deadline": "Rolling"
-      }
-    ],
-    "Jobs / Internships / Fellowships": [
-      {
-        "name": "AI4ALL Ignite Summer 2026",
-        "url": "https://ai-4-all.org/ai4all-ignite/",
-        "field": "AI/ML",
-        "location": "Virtual/Global",
-        "ageCategory": "University Students",
-        "deadline": "April 13 2026"
-      },
-      {
-        "name": "ADIA Lab Internships",
-        "url": "https://jobs.adia.ae/_/j/68F3B45AD3/",
-        "field": "Data Science/ML/AI/HPC",
-        "location": "UAE",
-        "ageCategory": "University/Recent grad",
-        "deadline": "April 3 2026"
-      },
-      {
-        "name": "WILD Fellowship",
-        "url": "https://www.wildleadershipforum.com/2026wildfellow",
-        "field": "Leadership Development/Humanitarian",
-        "location": "Virtual/Global",
-        "ageCategory": "Women at any career stage",
-        "deadline": "31 March 2026"
-      },
-      {
-        "name": "Hala Youth Ambassador",
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLScKcVoQECPIKDLMf0VYVi04jy1nHcOorWVW3pry6mvo9ykgKg/viewform",
-        "field": "Outreach / Events",
-        "location": "UAE",
-        "ageCategory": "University/Recent grad",
-        "deadline": "N/A"
-      },
-      {
-        "name": "LunarTech Apprentice Program",
-        "url": "https://www.lunartech.ai/our-careers",
-        "field": "Multiple Fields",
-        "location": "Global",
-        "ageCategory": "18+",
-        "deadline": "N/A"
-      },
-      {
-        "name": "Kode With Klossy",
-        "url": "https://www.kodewithklossy.com/camp",
-        "field": "Computer Science",
-        "location": "Remote/Onsite",
-        "ageCategory": "13-18",
-        "deadline": "TBD (Spring 2026)"
-      },
-      {
-        "name": "42 Abu Dhabi Bootcamp",
-        "url": "https://42abudhabi.ae/",
-        "field": "Computer Science",
-        "location": "Abu Dhabi",
-        "ageCategory": "NA",
-        "deadline": "Rolling"
-      },
-      {
-        "name": "Gigs - Home from College",
-        "url": "https://www.homefromcollege.com/gigs",
-        "field": "Marketing/Product/Others",
-        "location": "Remote/Global",
-        "ageCategory": "NA",
-        "deadline": "Rolling"
-      },
-      {
-        "name": "Mentor Me Collective - Grow With Google",
-        "url": "https://www.mentormecollective.org/grow-with-google",
-        "field": "CS / Data / IT / Cybersecurity / Project Mgt / UX",
-        "location": "Remote/Global",
-        "ageCategory": "NA",
-        "deadline": "Rolling"
-      },
-      {
-        "name": "Cercli (YC23) is Hiring",
-        "url": "https://careers.cercli.com/cercli",
-        "field": "SWE / Sales / Customer Service / Payroll Specialist",
-        "location": "Dubai",
-        "ageCategory": "NA",
-        "deadline": "Rolling"
-      }
-    ],
-    "Certificates": [
-      {
-        "name": "AI Nation - Afaaq [AWS Upskilling Program]",
-        "url": "https://www.ea.ae/ai-nation-afaaq-program",
-        "field": "Cloud / AI / CS"
-      },
-      {
-        "name": "AWS Cloud Practitioner Essentials",
-        "url": "https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/",
-        "field": "Cloud Computing"
-      },
-      {
-        "name": "Harvard's CS50 Python",
-        "url": "https://cs50.harvard.edu/python/",
-        "field": "Computer Science"
-      },
-      {
-        "name": "AI Safety Courses (+ Volunteer Projects)",
-        "url": "https://www.aisafety.com/self-study",
-        "field": "AI Safety / Ethics / CS / Policy"
-      },
-      {
-        "name": "Free Microsoft Training for Students",
-        "url": "https://learn.microsoft.com/en-us/training/student-hub/certifications",
-        "field": "Cloud / CS / AI"
-      },
-      {
-        "name": "Free Certified in Cybersecurity by ISC2",
-        "url": "https://www.isc2.org/landing/1mcc",
-        "field": "Cybersecurity"
-      },
-      {
-        "name": "Free Cybersecurity Courses | ECCouncil",
-        "url": "https://www.eccouncil.org/cybersecurity-exchange/cyber-novice/free-cybersecurity-courses-beginners/",
-        "field": "Cybersecurity"
-      },
-      {
-        "name": "Introduction to Security Principles in Cloud Computing",
-        "url": "https://www.skills.google/course_templates/1300?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=73599633",
-        "field": "Cybersecurity / Cloud Computing"
-      }
-    ],
-    "Research": [
-      {
-        "name": "ResearchGirl",
-        "url": "https://www.researchgirl.org/independent-research",
-        "field": "STEM",
-        "location": "Remote",
-        "ageCategory": "High School & Undergraduate",
-        "deadline": "NA (Runs May-Apr)"
-      },
-      {
-        "name": "Undergraduate Research & Innovation Competition - Abu Dhabi University",
-        "url": "https://www.adu.ac.ae/uric",
-        "field": "Multiple Fields",
-        "location": "Abu Dhabi, UAE",
-        "ageCategory": "Undergraduate",
-        "deadline": "8 March [Closed, but runs annually]"
-      },
-      {
-        "name": "MBZUAI Undergraduate Research Internship (UGRIP)",
-        "url": "https://mbzuai.ac.ae/ugrip/",
-        "field": "CS / Computer Vision / ML / NLP / Robotics",
-        "location": "Abu Dhabi, UAE",
-        "ageCategory": "Undergraduate",
-        "deadline": "26 February [Closed, but runs annually]"
-      },
-      {
-        "name": "NYUAD Summer Undergraduate Research Program",
-        "url": "https://nyuad.nyu.edu/en/academics/undergraduate/visiting-students/visiting-undergraduate-research.html#tab-4-interdisciplinary-",
-        "field": "Humanities / Engineering / Science / Multiple",
-        "location": "Abu Dhabi, UAE",
-        "ageCategory": "Undergraduate",
-        "deadline": "27 February [Closed, but runs annually]"
-      }
-    ],
-    "Competitions": [
-      {
-        "name": "Odoo Buildathon",
-        "url": "https://docs.google.com/forms/d/e/1FAIpQLSf24sZu2HiIy0W0-07LFZIiuxKSutX1BM2c-yNzjSS4l5mkmg/viewform",
-        "field": "Computer Science/AI/Business",
-        "location": "UAE/Virtual",
-        "ageCategory": "NA",
-        "deadline": "March 27 - April 7 2026"
-      },
-      {
-        "name": "LabLab.ai Hackathons",
-        "url": "https://lablab.ai/",
-        "field": "Computer Science",
-        "location": "UAE/Virtual",
-        "ageCategory": "NA",
-        "deadline": "Rolling"
-      },
-      {
-        "name": "Build with K2 Think V2 - Monthly Challenge",
-        "url": "https://build.k2think.ai/",
-        "field": "CS / AI",
-        "location": "Global/UAE",
-        "ageCategory": "NA",
-        "deadline": "Rolling (First deadline - March 10)"
-      }
-    ]
-  },
+  "schemaVersion": 2,
+  "opportunities": [
+    {
+      "name": "Art Dubai 2026 Volunteer",
+      "url": "https://docs.google.com/presentation/d/1u9nQXo8jfC26qjg9JRVb-gz-3nUdhv90uMKVcz7yX5c/edit?slide=id.g2e1c14f6cee_0_0#slide=id.g2e1c14f6cee_0_0",
+      "fields": [
+        "Marketing/Media"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Volunteer",
+      "cost": "Unknown",
+      "location": "Dubai",
+      "ageNote": "Depends on Volunteer role",
+      "deadline": null,
+      "deadlineNote": "Event runs 15-19 April",
+      "recurring": true,
+      "typicalMonth": "April"
+    },
+    {
+      "name": "DataKind",
+      "url": "https://www.datakind.org/",
+      "fields": [
+        "Tech/AI",
+        "Social Impact"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Volunteer",
+      "cost": "Unknown",
+      "location": "Global (Remote + Chapters)",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "AI for Good – Young AI Leaders Community",
+      "url": "https://aiforgood.itu.int/",
+      "fields": [
+        "Tech/AI",
+        "Social Impact"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Volunteer",
+      "cost": "Unknown",
+      "location": "Global",
+      "ageNote": "Youth (18–30 typical)",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "PRME Students (UN)",
+      "url": "https://www.unprme.org/prme-students/",
+      "fields": [
+        "Sustainability",
+        "Finance/Business"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Volunteer",
+      "cost": "Unknown",
+      "location": "Global",
+      "ageNote": "University Students",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Global Shapers Community",
+      "url": "https://www.globalshapers.org/",
+      "fields": [
+        "Leadership/Policy",
+        "Social Impact"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Volunteer",
+      "cost": "Unknown",
+      "location": "Global (City-based hubs)",
+      "deadline": null,
+      "rolling": true,
+      "deadlineNote": "Hub-dependent"
+    },
+    {
+      "name": "Develop for Good",
+      "url": "https://www.developforgood.org/",
+      "fields": [
+        "Tech/AI",
+        "Social Impact"
+      ],
+      "levels": [
+        "early-uni"
+      ],
+      "type": "Volunteer",
+      "cost": "Unknown",
+      "location": "Remote",
+      "ageNote": "University Students/Recent Grads",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Google Summer of Code (GSoC)",
+      "url": "https://summerofcode.withgoogle.com/",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Fellowship / Program",
+      "cost": "Stipend",
+      "location": "Global (Remote)",
+      "ageNote": "18+",
+      "deadline": "2026-03-31",
+      "recurring": true,
+      "typicalMonth": "March"
+    },
+    {
+      "name": "Volunteers.ae",
+      "url": "https://www.volunteers.ae/",
+      "fields": [
+        "Social Impact"
+      ],
+      "levels": [
+        "high-school",
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Volunteer",
+      "cost": "Unknown",
+      "location": "UAE",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "AI4ALL Ignite Summer 2026",
+      "url": "https://ai-4-all.org/ai4all-ignite/",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni"
+      ],
+      "type": "Fellowship / Program",
+      "cost": "Unknown",
+      "location": "Virtual/Global",
+      "ageNote": "University Students",
+      "deadline": "2026-04-13"
+    },
+    {
+      "name": "ADIA Lab Internships",
+      "url": "https://jobs.adia.ae/_/j/68F3B45AD3/",
+      "fields": [
+        "Tech/AI",
+        "Finance/Business"
+      ],
+      "levels": [
+        "advanced-uni"
+      ],
+      "type": "Job / Internship",
+      "cost": "Unknown",
+      "location": "UAE",
+      "ageNote": "University/Recent grad",
+      "deadline": "2026-04-03"
+    },
+    {
+      "name": "WILD Fellowship",
+      "url": "https://www.wildleadershipforum.com/2026wildfellow",
+      "fields": [
+        "Leadership/Policy",
+        "Social Impact"
+      ],
+      "levels": [
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Fellowship / Program",
+      "cost": "Unknown",
+      "location": "Virtual/Global",
+      "ageNote": "Women at any career stage",
+      "deadline": "2026-03-31"
+    },
+    {
+      "name": "Hala Youth Ambassador",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScKcVoQECPIKDLMf0VYVi04jy1nHcOorWVW3pry6mvo9ykgKg/viewform",
+      "fields": [
+        "Marketing/Media"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Job / Internship",
+      "cost": "Unknown",
+      "location": "UAE",
+      "ageNote": "University/Recent grad",
+      "deadline": null,
+      "deadlineNote": "No deadline listed"
+    },
+    {
+      "name": "LunarTech Apprentice Program",
+      "url": "https://www.lunartech.ai/our-careers",
+      "fields": [
+        "Multi-field"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Job / Internship",
+      "cost": "Unknown",
+      "location": "Global",
+      "ageNote": "18+",
+      "deadline": null,
+      "deadlineNote": "No deadline listed"
+    },
+    {
+      "name": "Kode With Klossy",
+      "url": "https://www.kodewithklossy.com/camp",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "high-school"
+      ],
+      "type": "Fellowship / Program",
+      "cost": "Unknown",
+      "location": "Remote/Onsite",
+      "ageNote": "13-18",
+      "deadline": null,
+      "deadlineNote": "TBD (Spring 2026)",
+      "recurring": true
+    },
+    {
+      "name": "42 Abu Dhabi Bootcamp",
+      "url": "https://42abudhabi.ae/",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Fellowship / Program",
+      "cost": "Unknown",
+      "location": "Abu Dhabi",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Gigs - Home from College",
+      "url": "https://www.homefromcollege.com/gigs",
+      "fields": [
+        "Marketing/Media",
+        "Product"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Job / Internship",
+      "cost": "Unknown",
+      "location": "Remote/Global",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Mentor Me Collective - Grow With Google",
+      "url": "https://www.mentormecollective.org/grow-with-google",
+      "fields": [
+        "Tech/AI",
+        "Product"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Fellowship / Program",
+      "cost": "Unknown",
+      "location": "Remote/Global",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Cercli (YC23) is Hiring",
+      "url": "https://careers.cercli.com/cercli",
+      "fields": [
+        "Tech/AI",
+        "Finance/Business"
+      ],
+      "levels": [
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Job / Internship",
+      "cost": "Unknown",
+      "location": "Dubai",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "AI Nation - Afaaq [AWS Upskilling Program]",
+      "url": "https://www.ea.ae/ai-nation-afaaq-program",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Certificate / Course",
+      "cost": "Unknown",
+      "location": "Online",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "AWS Cloud Practitioner Essentials",
+      "url": "https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Certificate / Course",
+      "cost": "Unknown",
+      "location": "Online",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Harvard's CS50 Python",
+      "url": "https://cs50.harvard.edu/python/",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "high-school",
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Certificate / Course",
+      "cost": "Unknown",
+      "location": "Online",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "AI Safety Courses (+ Volunteer Projects)",
+      "url": "https://www.aisafety.com/self-study",
+      "fields": [
+        "Tech/AI",
+        "Leadership/Policy"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Certificate / Course",
+      "cost": "Unknown",
+      "location": "Online",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Free Microsoft Training for Students",
+      "url": "https://learn.microsoft.com/en-us/training/student-hub/certifications",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Certificate / Course",
+      "cost": "Free",
+      "location": "Online",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Free Certified in Cybersecurity by ISC2",
+      "url": "https://www.isc2.org/landing/1mcc",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Certificate / Course",
+      "cost": "Free",
+      "location": "Online",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Free Cybersecurity Courses | ECCouncil",
+      "url": "https://www.eccouncil.org/cybersecurity-exchange/cyber-novice/free-cybersecurity-courses-beginners/",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "high-school",
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Certificate / Course",
+      "cost": "Free",
+      "location": "Online",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Introduction to Security Principles in Cloud Computing",
+      "url": "https://www.skills.google/course_templates/1300?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=73599633",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Certificate / Course",
+      "cost": "Unknown",
+      "location": "Online",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "ResearchGirl",
+      "url": "https://www.researchgirl.org/independent-research",
+      "fields": [
+        "Science/Health"
+      ],
+      "levels": [
+        "high-school",
+        "early-uni"
+      ],
+      "type": "Research",
+      "cost": "Unknown",
+      "location": "Remote",
+      "ageNote": "High School & Undergraduate",
+      "deadline": null,
+      "deadlineNote": "Runs May-Apr"
+    },
+    {
+      "name": "Undergraduate Research & Innovation Competition - Abu Dhabi University",
+      "url": "https://www.adu.ac.ae/uric",
+      "fields": [
+        "Multi-field"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Research",
+      "cost": "Unknown",
+      "location": "Abu Dhabi, UAE",
+      "ageNote": "Undergraduate",
+      "deadline": "2026-03-08",
+      "recurring": true,
+      "typicalMonth": "March"
+    },
+    {
+      "name": "MBZUAI Undergraduate Research Internship (UGRIP)",
+      "url": "https://mbzuai.ac.ae/ugrip/",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Research",
+      "cost": "Unknown",
+      "location": "Abu Dhabi, UAE",
+      "ageNote": "Undergraduate",
+      "deadline": "2026-02-26",
+      "recurring": true,
+      "typicalMonth": "February"
+    },
+    {
+      "name": "NYUAD Summer Undergraduate Research Program",
+      "url": "https://nyuad.nyu.edu/en/academics/undergraduate/visiting-students/visiting-undergraduate-research.html#tab-4-interdisciplinary-",
+      "fields": [
+        "Multi-field"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Research",
+      "cost": "Unknown",
+      "location": "Abu Dhabi, UAE",
+      "ageNote": "Undergraduate",
+      "deadline": "2026-02-27",
+      "recurring": true,
+      "typicalMonth": "February"
+    },
+    {
+      "name": "Odoo Buildathon",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLSf24sZu2HiIy0W0-07LFZIiuxKSutX1BM2c-yNzjSS4l5mkmg/viewform",
+      "fields": [
+        "Tech/AI",
+        "Finance/Business"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni"
+      ],
+      "type": "Competition",
+      "cost": "Unknown",
+      "location": "UAE/Virtual",
+      "deadline": "2026-04-07"
+    },
+    {
+      "name": "LabLab.ai Hackathons",
+      "url": "https://lablab.ai/",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Competition",
+      "cost": "Unknown",
+      "location": "UAE/Virtual",
+      "deadline": null,
+      "rolling": true
+    },
+    {
+      "name": "Build with K2 Think V2 - Monthly Challenge",
+      "url": "https://build.k2think.ai/",
+      "fields": [
+        "Tech/AI"
+      ],
+      "levels": [
+        "early-uni",
+        "advanced-uni",
+        "professional"
+      ],
+      "type": "Competition",
+      "cost": "Unknown",
+      "location": "Global/UAE",
+      "deadline": null,
+      "rolling": true,
+      "deadlineNote": "First deadline - March 10"
+    }
+  ],
   "educationResources": [
     {
       "name": "Github Repo: AI Engineering Handbook",

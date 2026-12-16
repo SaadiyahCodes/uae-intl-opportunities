@@ -1,350 +1,240 @@
 #!/usr/bin/env python3
-import json
-from typing import TypedDict
-from datetime import datetime, timedelta
-import re
+"""Builds README.md, index.md and CLOSED.md from data.json.
 
-class Opportunity(TypedDict, total=False):
-    name:        str
-    url:         str
-    field:       str
-    location:    str
-    ageCategory: str
-    deadline:    str
-
-
-class Certificate(TypedDict):
-    name:  str
-    url:   str
-    field: str
-
-
-class EducationResource(TypedDict):
-    name:        str
-    url:         str
-    description: str
-
-
-class PeopleCommunity(TypedDict):
-    name:        str
-    url:         str
-    description: str
-
-
-class OpportunitiesSchema(TypedDict):
-    closingSoon:        list[Opportunity]
-    categories:         dict[str, list[Opportunity]]
-    certificates:       list[Certificate]
-    educationResources: list[EducationResource]
-    peopleCommunities:  list[PeopleCommunity]
-
-
-class ClosedOpportunity(TypedDict, total=False):
-    name:        str
-    url:         str
-    field:       str
-    location:    str
-    ageCategory: str
-    deadline:    str
-    closedDate:  str
-    category:    str
-
-
-def main():
-    # Load active opportunities
-    with open('data.json', 'r', encoding='utf-8') as f:
-        data: OpportunitiesSchema = json.load(f)
-
-    # Load closed opportunities
-    try:
-        with open('closed_opportunities.json', 'r', encoding='utf-8') as f:
-            closed_data = json.load(f)
-    except FileNotFoundError:
-        closed_data = []
-
-    # Auto-close expired opportunities
-    print("Checking for expired opportunities...")
-    moved = auto_close_expired_opportunities(data, closed_data)
-    if moved > 0:
-        print(f"Auto-closed {moved} expired opportunity/opportunities")
-        # Save updated data
-        with open('data.json', 'w', encoding='utf-8') as f:
-            json.dump(data, f, indent=2, ensure_ascii=False)
-        with open('closed_opportunities.json', 'w', encoding='utf-8') as f:
-            json.dump(closed_data, f, indent=2, ensure_ascii=False)
-    else:
-        print("No expired opportunities found")
-
-    # Generate content
-    tables_content = generate_tables_section(data)
-    
-    # Generate index.md (for GitHub Pages - with front matter)
-    with open('index_template.md', 'r', encoding='utf-8') as f:
-        index_template = f.read()
-    final_index = insert_generated_content(index_template, tables_content)
-    with open('index.md', 'w', encoding='utf-8') as f:
-        f.write(final_index)
-    
-    # Generate README.md (for GitHub repo - without front matter)
-    with open('README_template.md', 'r', encoding='utf-8') as f:
-        readme_template = f.read()
-    final_readme = insert_generated_content(readme_template, tables_content)
-    with open('README.md', 'w', encoding='utf-8') as f:
-        f.write(final_readme)
-
-    generate_closed_opportunities_page(closed_data)
-    print("index.md, README.md, and CLOSED.md generated successfully!")
-
-
-def insert_generated_content(template, tables_content):
-    """Insert content while preserving front matter"""
-    start_marker = "<!-- AUTO-GENERATED-TABLES-START -->"
-    end_marker = "<!-- AUTO-GENERATED-TABLES-END -->"
-
-    if start_marker not in template or end_marker not in template:
-        # Fallback - append content
-        return template + "\n\n" + tables_content
-    
-    start_index = template.index(start_marker) + len(start_marker)
-    end_index = template.index(end_marker)
-
-    return (
-        template[:start_index]
-        + "\n\n"
-        + tables_content.strip()
-        + "\n\n"
-        + template[end_index:]
-    )
-
-def parse_deadline(deadline_str):
-    """Parse deadline string and return date object"""
-    if not deadline_str or deadline_str.lower() in ['na', 'rolling', 'n/a', '']:
-        return None
-    
-    try:
-        # Handle formats like "6 March", "March 6", "17 March"
-        current_year = datetime.now().year
-        
-        # Try different date formats
-        for fmt in ['%d %B', '%B %d', '%d %b', '%b %d']:
-            try:
-                parsed = datetime.strptime(deadline_str.strip(), fmt)
-                # Add current year
-                deadline = parsed.replace(year=current_year)
-                
-                # If deadline is in the past and we're in Q1 next year, 
-                # it might have been from last year
-                if deadline < datetime.now() - timedelta(days=365):
-                    deadline = deadline.replace(year=current_year + 1)
-                
-                return deadline
-            except ValueError:
-                continue
-        
-        # Try full date format YYYY-MM-DD
-        return datetime.strptime(deadline_str, '%Y-%m-%d')
-    except:
-        return None
-    
-
-def auto_close_expired_opportunities(data, closed_data):
-    """Automatically move opportunities past their deadline to closed"""
-    today = datetime.now()
-    moved_count = 0
-    
-    # Check closingSoon
-    if 'closingSoon' in data:
-        to_remove = []
-        for i, opp in enumerate(data['closingSoon']):
-            deadline = parse_deadline(opp.get('deadline', ''))
-            if deadline and deadline < today - timedelta(days=1):
-                # Add to closed
-                opp['category'] = 'Closing Soon'
-                opp['closedDate'] = deadline.strftime('%Y-%m-%d')
-                closed_data.append(opp)
-                to_remove.append(i)
-                moved_count += 1
-                print(f"  ✓ Auto-closed: {opp['name']} (deadline: {opp.get('deadline')})")
-        
-        # Remove in reverse order to maintain indices
-        for i in reversed(to_remove):
-            data['closingSoon'].pop(i)
-    
-    # Check each category
-    if 'categories' in data:
-        for category, opportunities in data['categories'].items():
-            to_remove = []
-            for i, opp in enumerate(opportunities):
-                deadline = parse_deadline(opp.get('deadline', ''))
-                if deadline and deadline < today - timedelta(days=1):
-                    # Add to closed
-                    opp['category'] = category
-                    opp['closedDate'] = deadline.strftime('%Y-%m-%d')
-                    closed_data.append(opp)
-                    to_remove.append(i)
-                    moved_count += 1
-                    print(f"  ✓ Auto-closed: {opp['name']} from {category} (deadline: {opp.get('deadline')})")
-            
-            # Remove in reverse order
-            for i in reversed(to_remove):
-                opportunities.pop(i)
-    
-    return moved_count
-
-def generate_tables_section(data):
-    content = ""
-
-    # Closing Soon
-    closing_soon = data.get('closingSoon', [])
-    if closing_soon:
-        content += "## ❗ Closing Soon\n\n"
-        content += generate_table(
-            ['Name', 'Field', 'Deadline'],
-            closing_soon,
-            ['name', 'field', 'deadline']
-        )
-        content += "\n---\n\n"
-
-    # Categories
-    for category, opportunities in data.get('categories', {}).items():
-        if not opportunities:
-            continue
-
-        content += f"## {category}\n\n"
-
-        if category == "Certificates":
-            content += generate_table(
-                ['Name', 'Field'],
-                opportunities,
-                ['name', 'field']
-            )
-        else:
-            content += generate_table(
-                ['Name', 'Field', 'Location', 'Age Category', 'Deadline'],
-                opportunities,
-                ['name', 'field', 'location', 'ageCategory', 'deadline']
-            )
-
-        content += "\n---\n\n"
-
-    # Education Resources
-    resources = data.get('educationResources', [])
-    if resources:
-        content += "## Education Resources\n\n"
-        for resource in resources:
-            content += f"- [{resource['name']}]({resource['url']}): {resource['description']}  \n"
-        content += "\n---\n\n"
-
-    # People/Communities
-    people = data.get('peopleCommunities', [])
-    if people:
-        content += "## People/Communities/Job Boards\n\n"
-        for item in people:
-            description = item.get('description', '')
-            content += f"- [{item['name']}]({item['url']}): {description}  \n"
-        content += "\n---\n\n"
-
-    return content
-
-
-def generate_table(headers: list[str], items: list[Opportunity], fields: list[str]) -> str:
-    """Generate a markdown table with given headers and items"""
-    if not items:
-        return ""
-
-    # Table header
-    table = "| " + " | ".join(headers) + " |\n"
-    table += "| " + " | ".join(["-------"] * len(headers)) + " |\n"
-
-    # Table rows
-    for item in items:
-        row = []
-        for field_index, field in enumerate(fields):
-            value = str(item.get(field, "")).replace("|", "\\|")
-
-            # Create hyperlink for name field
-            if field_index == 0:
-                url = item.get('url', '')
-                if url and url != 'NA':
-                    value = f"[{value}]({url})"
-
-            row.append(value)
-        table += "| " + " | ".join(row) + " |  \n"
-
-    return table
-
-
-def generate_closed_opportunities_page(closed_opportunities):
-    """Generate CLOSED.md using template"""
-    
-    # Try to load template with front matter
-    try:
-        with open('CLOSED_template.md', 'r', encoding='utf-8') as f:
-            template = f.read()
-    except FileNotFoundError:
-        # Fallback template if file doesn't exist
-        template = """---
-layout: default
-title: Closed Opportunities Archive
----
-# 🗄️ Closed Opportunities Archive
-
-This page contains opportunities that have closed or expired. We keep them here for reference and to help you discover similar opportunities that may reopen in the future.
-
-> [!TIP]
-> Many of these opportunities run annually! Bookmark this page and check back next year.
-
-**[← Back to Active Opportunities](README.md)**
-
----
-
-<!-- AUTO-GENERATED-CONTENT-START -->
-<!-- AUTO-GENERATED-CONTENT-END -->
-
-### Notes
-
-- These opportunities have passed their deadline or are no longer accepting applications
-- Check if similar opportunities will be offered in the future
-- Many programs run annually - set a reminder to apply next year!
-
-**[← Back to Active Opportunities](README.md)**
+    python generate_readme.py                      normal run (also archives expired entries)
+    python generate_readme.py --dry-run            validate + build in memory, write nothing
+    python generate_readme.py --today 2027-03-01   pretend it is another day (for testing)
 """
-    
-    content = ""
-    
-    if not closed_opportunities:
-        content = "_No closed opportunities yet._\n"
+import argparse
+import json
+import sys
+from datetime import date, timedelta
+from pathlib import Path
+
+import opp_schema as schema
+from opp_schema import FIELDS, LEVELS, MONTHS
+
+CLOSING_SOON_DAYS = 30
+TABLE_MARKERS = ("<!-- AUTO-GENERATED-TABLES-START -->", "<!-- AUTO-GENERATED-TABLES-END -->")
+CLOSED_MARKERS = ("<!-- AUTO-GENERATED-CONTENT-START -->", "<!-- AUTO-GENERATED-CONTENT-END -->")
+
+
+# ------------------------------------------------------------------ helpers
+def esc(text):
+    """Make text safe inside a markdown table cell."""
+    return str(text).replace("|", "\\|").replace("\n", " ").strip()
+
+
+def link(name, url):
+    return f"[{esc(name)}]({url.replace('(', '%28').replace(')', '%29')})"
+
+
+def deadline_of(o):
+    return schema.parse_iso_date(o.get("deadline"))
+
+
+def fmt_date(d):
+    return f"{d.day} {d.strftime('%b %Y')}"
+
+
+def sort_key(o):
+    d = deadline_of(o)
+    return (d is None, d or date.max, o["name"].lower())
+
+
+def level_cell(o):
+    icons = "".join(LEVELS[k][0] for k in LEVELS if k in o["levels"])
+    age = o.get("ageNote")
+    return f"{icons}<br><sub>{esc(age)}</sub>" if age else icons
+
+
+def deadline_cell(o):
+    d = deadline_of(o)
+    if d:
+        main = fmt_date(d)
+    elif o.get("rolling"):
+        main = "Rolling"
+    elif o.get("recurring") and o.get("typicalMonth"):
+        main = f"Usually {o['typicalMonth']}"
     else:
-        # Group by category
-        by_category = {}
-        for opp in closed_opportunities:
-            category = opp.get('category', 'Other')
-            if category not in by_category:
-                by_category[category] = []
-            by_category[category].append(opp)
-        
-        # Sort by closed date (most recent first)
-        for category in by_category:
-            by_category[category].sort(
-                key=lambda x: x.get('closedDate', ''), 
-                reverse=True
-            )
-        
-        # Generate tables by category
-        for category in sorted(by_category.keys()):
-            opportunities = by_category[category]
-            content += f"## {category}\n\n"
-            
-            headers = ['Name', 'Field', 'Location', 'Deadline', 'Closed']
-            fields = ['name', 'field', 'location', 'deadline', 'closedDate']
-            
-            content += generate_table(headers, opportunities, fields)
-            content += "\n---\n\n"
-    
-    final_closed = insert_generated_content(template, content)
-    
-    with open('CLOSED.md', 'w', encoding='utf-8') as f:
-        f.write(final_closed)
+        main = "—"
+    note = o.get("deadlineNote")
+    if not note:
+        return main
+    return esc(note) if main == "—" else f"{main}<br><sub>{esc(note)}</sub>"
+
+
+def table(headers, rows):
+    out = "| " + " | ".join(headers) + " |\n"
+    out += "| " + " | ".join(["-------"] * len(headers)) + " |\n"
+    for row in rows:
+        out += "| " + " | ".join(row) + " |\n"
+    return out
+
+
+def opp_table(items):
+    rows = []
+    for o in items:
+        cost = o.get("cost", "Unknown")
+        rows.append([
+            link(o["name"], o["url"]),
+            level_cell(o),
+            esc(o["type"]),
+            "—" if cost == "Unknown" else esc(cost),
+            esc(o["location"]),
+            deadline_cell(o),
+        ])
+    return table(["Name", "Level", "Type", "Cost", "Location", "Deadline"], rows)
+
+
+def details(title, count, body, open_=False):
+    flag = " open" if open_ else ""
+    return (f'<details markdown="1"{flag}>\n<summary><b>{title}</b> ({count})</summary>\n\n'
+            f"{body}\n</details>\n")
+
+
+# ---------------------------------------------------------- archive handling
+def dedupe_closed(items):
+    """One row per program (same URL): keep the most recent closure."""
+    best = {}
+    for o in items:
+        k = schema.url_key(o["url"])
+        if k not in best or o["closedDate"] > best[k]["closedDate"]:
+            best[k] = o
+    return sorted(best.values(), key=lambda o: (o["closedDate"], o["name"].lower()), reverse=True)
+
+
+def auto_close(data, closed, today):
+    keep, moved = [], []
+    for o in data["opportunities"]:
+        d = deadline_of(o)
+        if d and d < today:
+            moved.append({**o, "closedDate": d.isoformat()})
+        else:
+            keep.append(o)
+    data["opportunities"] = keep
+    return moved, dedupe_closed(closed + moved)
+
+
+# ------------------------------------------------------------- page content
+def build_tables(data, today):
+    opps = data["opportunities"]
+    parts = []
+
+    legend = " · ".join(f"{emoji} {label}" for emoji, label in LEVELS.values())
+    parts.append(f"**Level guide:** {legend}\n")
+    parts.append(f"_{len(opps)} active opportunities. Open a folder below to browse by field._\n")
+
+    cutoff = today + timedelta(days=CLOSING_SOON_DAYS)
+    soon = sorted((o for o in opps if deadline_of(o) and deadline_of(o) <= cutoff), key=sort_key)
+    if soon:
+        parts.append(f"## ❗ Closing soon (next {CLOSING_SOON_DAYS} days)\n\n{opp_table(soon)}\n")
+
+    parts.append("## Browse by field\n")
+    for field, emoji in FIELDS.items():
+        items = sorted((o for o in opps if field in o["fields"]), key=sort_key)
+        if items:
+            parts.append(details(f"{emoji} {field}", len(items), opp_table(items)))
+
+    for key, title in (("educationResources", "💎 Education Resources"),
+                       ("peopleCommunities", "🌐 People / Communities / Job Boards")):
+        items = data.get(key, [])
+        if items:
+            body = "".join(f"- {link(i['name'], i['url'])}: {i['description']}\n" for i in items)
+            parts.append(details(title, len(items), body))
+
+    return "\n".join(parts)
+
+
+def month_distance(o, today):
+    tm = o.get("typicalMonth")
+    if tm not in MONTHS:
+        return 99
+    return (MONTHS.index(tm) + 1 - today.month) % 12
+
+
+def closed_table(items, annual):
+    rows = []
+    for o in items:
+        row = [link(o["name"], o["url"]), esc(o["type"]), esc(o["location"])]
+        if annual:
+            row.append(esc(o.get("typicalMonth", "—")))
+        row.append(o["closedDate"])
+        rows.append(row)
+    headers = ["Name", "Type", "Location"] + (["Usually around"] if annual else []) + ["Last closed"]
+    return table(headers, rows)
+
+
+def build_closed(closed, today):
+    if not closed:
+        return "_No closed opportunities yet._\n"
+    annual = sorted((o for o in closed if o.get("recurring")), key=lambda o: month_distance(o, today))
+    rest = [o for o in closed if not o.get("recurring")]
+    parts = []
+    if annual:
+        parts.append("## 🔁 Runs every year, watch for these\n\n_Sorted by which comes up next._\n\n"
+                     + closed_table(annual, True))
+    if rest:
+        parts.append("## Other closed opportunities\n\n" + closed_table(rest, False))
+    return "\n---\n\n".join(parts)
+
+
+def insert_generated(template, content, markers):
+    start, end = markers
+    if start not in template or end not in template:
+        sys.exit(f"error: template is missing the markers {start} / {end}")
+    i = template.index(start) + len(start)
+    j = template.index(end)
+    return template[:i] + "\n\n" + content.strip() + "\n\n" + template[j:]
+
+
+def write_json(path, obj):
+    Path(path).write_text(json.dumps(obj, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+# --------------------------------------------------------------------- main
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--dry-run", action="store_true", help="check and build, but write nothing")
+    ap.add_argument("--today", help="pretend today is YYYY-MM-DD")
+    args = ap.parse_args()
+    today = date.fromisoformat(args.today) if args.today else date.today()
+
+    data = schema.load_json("data.json")
+    closed = schema.load_json("closed_opportunities.json", default=[])
+
+    errors, warnings = schema.validate(data, closed, today, warn_expired=args.dry_run)
+    for w in warnings:
+        print("warning:", w)
+    if errors:
+        for e in errors:
+            print("ERROR:  ", e)
+        sys.exit(f"\n{len(errors)} error(s) in the data files. Nothing was generated.")
+
+    moved, new_closed = auto_close(data, closed, today)
+    for o in moved:
+        print(f"archived: {o['name']} (deadline {o['deadline']})")
+
+    tables = build_tables(data, today)
+    closed_md = build_closed(new_closed, today)
+
+    read = lambda p: Path(p).read_text(encoding="utf-8")
+    index_md = insert_generated(read("index_template.md"), tables, TABLE_MARKERS)
+    readme_md = insert_generated(read("README_template.md"), tables, TABLE_MARKERS)
+    closed_page = insert_generated(read("CLOSED_template.md"), closed_md, CLOSED_MARKERS)
+
+    if args.dry_run:
+        print(f"dry run OK: {len(data['opportunities'])} active, {len(new_closed)} closed, "
+              f"{len(moved)} would be archived.")
+        return
+
+    if moved or new_closed != closed:
+        write_json("data.json", data)
+        write_json("closed_opportunities.json", new_closed)
+    Path("index.md").write_text(index_md, encoding="utf-8")
+    Path("README.md").write_text(readme_md, encoding="utf-8")
+    Path("CLOSED.md").write_text(closed_page, encoding="utf-8")
+    print("index.md, README.md and CLOSED.md generated.")
 
 
 if __name__ == "__main__":

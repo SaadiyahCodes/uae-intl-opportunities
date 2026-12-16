@@ -1,0 +1,106 @@
+name: Submit an opportunity
+description: Suggest a program, internship, competition, course or community for the list
+title: "[Submit] "
+labels: ["new-opportunity"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for contributing! Fill this in and the maintainer will add it to the list.
+        Please only submit opportunities you have checked yourself, and always check for fees.
+  - type: input
+    id: name
+    attributes:
+      label: Name of the opportunity
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link (official page or application form)
+      placeholder: https://
+    validations:
+      required: true
+  - type: dropdown
+    id: type
+    attributes:
+      label: What kind of opportunity is it?
+      options:
+        - Volunteer
+        - Job / Internship
+        - Fellowship / Program
+        - Competition
+        - Research
+        - Certificate / Course
+    validations:
+      required: true
+  - type: dropdown
+    id: fields
+    attributes:
+      label: Field(s)
+      description: Pick every field that fits.
+      multiple: true
+      options:
+        - Tech/AI
+        - Product
+        - Finance/Business
+        - Marketing/Media
+        - Leadership/Policy
+        - Science/Health
+        - Sustainability
+        - Social Impact
+        - Multi-field
+    validations:
+      required: true
+  - type: dropdown
+    id: levels
+    attributes:
+      label: Who is it best for?
+      description: "High school / Early university (freshers, first years) / Advanced uni or recent grad / Professional"
+      multiple: true
+      options:
+        - High school
+        - Early university
+        - Advanced uni / recent grad
+        - Professional
+    validations:
+      required: true
+  - type: dropdown
+    id: cost
+    attributes:
+      label: Cost to participate
+      options:
+        - Free
+        - Paid
+        - Stipend
+        - Varies
+        - Unknown
+    validations:
+      required: true
+  - type: input
+    id: location
+    attributes:
+      label: Location
+      placeholder: Dubai / UAE / Remote / Global
+    validations:
+      required: true
+  - type: input
+    id: deadline
+    attributes:
+      label: Deadline
+      description: A date like 2027-03-15, or write "Rolling" if there is no fixed deadline.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else? (eligibility, age limit, does it run every year?)
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Checklist
+      options:
+        - label: I opened the link and it works
+          required: true
+        - label: I checked whether there are any fees
+          required: true

@@ -1,93 +1,82 @@
 # Contributing to the Opportunities List
 
-Thank you for contributing to this list to make an impact. This file presents all the guidelines to help everyone interested in making an impact.
+Thank you for helping students and young professionals find opportunities! There are two ways to contribute.
 
-## Steps to Contribute
-1. Fork the repo
-2. Create a branch
-3. Edit the `data.json` to add/edit any opportunities
-   Below is a format for each category
-```
+## Option 1: No GitHub knowledge needed
+
+Fill in the form: **[Submit an opportunity](https://github.com/SaadiyahCodes/uae-intl-opportunities/issues/new?template=submit-opportunity.yml)** (needs a free GitHub account).
+The maintainer will review and add it. Spotted a dead link or a wrong deadline? Open an issue the same way and say what's wrong.
+
+## Option 2: Add it yourself with a pull request
+
+1. Fork the repo and create a branch.
+2. Edit **`data.json` only**. Never edit `README.md`, `index.md` or `CLOSED.md`, they are generated automatically and your changes would be overwritten.
+3. Add your entry to the `"opportunities"` list (format below).
+4. Open a pull request. A check runs automatically and tells you in plain language if something is wrong.
+5. Once merged, the README and website update on their own.
+
+You can also check your entry locally before opening the PR: `python generate_readme.py --dry-run`
+
+## Entry format
+
+```json
 {
-  "closingSoon": [
-    {
-      "name": "Program Name",
-      "description": "Short description",
-      "deadline": "March 30, 2026",
-      "url": "https://example.com"
-    }
-  ],
-  "categories": {
-    "Volunteer": [
-      {
-        "name": "DataKind",
-        "url": "https://www.datakind.org/",
-        "field": "Data Science / AI for Social Good",
-        "location": "Global (Remote + Chapters)",
-        "ageCategory": "All",
-        "deadline": "Rolling"
-      }
-    ],
-    "Jobs / Internships / Fellowships": [
-      {
-        "name": "LunarTech Apprentice Program",
-        "url": "https://www.lunartech.ai/our-careers",
-        "field": "Multiple Fields",
-        "location": "Global",
-        "ageCategory": "18+",
-        "deadline": "N/A"
-      }
-    ],
-    "Certificates": [
-      {
-        "name": "AWS Cloud Practitioner Essentials",
-        "url": "https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/",
-        "field": "Cloud Computing"
-      }
-    ],
-    "Research": [
-      {
-        "name": "ResearchGirl",
-        "url": "https://www.researchgirl.org/independent-research",
-        "field": "STEM",
-        "location": "Remote",
-        "ageCategory": "High School & Undergraduate",
-        "deadline": "NA (Runs May-Apr)"
-      }
-    ],
-    "Competitions": [
-      {
-        "name": "FemTech Hackathon",
-        "url": "https://schools.expocitydubai.com/en/femtech-hackathon-2026/#msdynmkt_trackingcontext=0544e260-0bab-4e44-83eb-fe2dec920100",
-        "field": "Science/Health/Innovation",
-        "location": "Dubai, UAE",
-        "ageCategory": "16-18",
-        "deadline": "6 March"
-      }
-    ]
-  },
-  "educationResources": [
-    {
-      "name": "Github Repo: AI Engineering Handbook",
-      "url": "https://github.com/DataExpert-io/ai-engineer-handbook",
-      "description": "Computer Science/AI"
-    }
-  ],
-  "peopleCommunities": [
-    {
-      "name": "Socia",
-      "url": "https://www.instagram.com/socia.ae/",
-      "description": "Opportunities in the Gulf"
-    }
-  ]
+  "name": "Kode With Klossy",
+  "url": "https://www.kodewithklossy.com/camp",
+  "fields": ["Tech/AI"],
+  "levels": ["high-school"],
+  "type": "Fellowship / Program",
+  "cost": "Unknown",
+  "location": "Remote/Onsite",
+  "ageNote": "13-18",
+  "deadline": null,
+  "deadlineNote": "TBD (Spring 2027)",
+  "recurring": true
 }
-
-
 ```
-Ensure that you follow the exact format based on the type of opportunity you're adding.
 
-4. Open a Pull Request
-5. The README will autogenerate via GitHub Actions once PR approved
+### Required
 
-If you face any issues, are unsure about the process, or would prefer to send the opportunity directly to me,
-please reach out to me on [LinkedIn](https://www.linkedin.com/in/saadiyah-asif/)
+| Key | What to put |
+| --- | --- |
+| `name` | The program's name |
+| `url` | Official page or application form. Use the clean link, without `?utm_...` tracking bits |
+| `fields` | One or more of: `Tech/AI`, `Product`, `Finance/Business`, `Marketing/Media`, `Leadership/Policy`, `Science/Health`, `Sustainability`, `Social Impact`, `Multi-field` |
+| `levels` | One or more of: `high-school`, `early-uni`, `advanced-uni`, `professional` (see below) |
+| `type` | One of: `Volunteer`, `Job / Internship`, `Fellowship / Program`, `Competition`, `Research`, `Certificate / Course` |
+| `location` | e.g. `Dubai`, `UAE`, `Remote`, `Global`, `Online` |
+| `deadline` | A date written `YYYY-MM-DD` (e.g. `2027-03-15`), or `null` if there isn't one |
+
+### Optional
+
+| Key | What to put |
+| --- | --- |
+| `cost` | `Free`, `Paid`, `Stipend`, `Varies` or `Unknown` |
+| `ageNote` | Eligibility in words, e.g. `13-18`, `18+`, `Women only` |
+| `rolling` | `true` if you can apply any time |
+| `deadlineNote` | Extra deadline info, e.g. `Event runs 15-19 April` |
+| `recurring` | `true` if it runs every year |
+| `typicalMonth` | If recurring: the month it usually happens, e.g. `"March"` |
+| `lastVerified` | The date you last checked the link, `YYYY-MM-DD` |
+
+If `deadline` is `null`, add `"rolling": true` or a `deadlineNote` so readers know why.
+
+### Levels
+
+| Level | Who it suits | Examples |
+| --- | --- | --- |
+| 🟢 `high-school` | School students | MUN, student orgs, Kode With Klossy |
+| 🟡 `early-uni` | Freshers / first and second years | Fellowships, hackathons, unpaid internships, Develop for Good |
+| 🟠 `advanced-uni` | Upper-year students, recent grads | Research programs, competitive internships |
+| 🔴 `professional` | Working professionals | Professional certifications, jobs |
+
+An opportunity can have more than one level. When unsure, pick the ones that fit and mention eligibility in `ageNote`.
+
+## What gets approved
+
+- The link works and goes to the official page
+- Any fees are stated (or `cost` is `Unknown`). Pay-to-apply schemes won't be added
+- It is not already on the list
+- Expired opportunities are moved to the archive automatically, so you don't need to remove them
+
+Questions? Reach out on [LinkedIn](https://www.linkedin.com/in/saadiyah-asif/).

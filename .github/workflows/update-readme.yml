@@ -7,8 +7,10 @@ on:
       - 'data.json'                           # Metadata file
       - 'closed_opportunities.json'
       - 'generate_readme.py'                  # Update script
+      - 'opp_schema.py'                       # Shared fields/levels + validation
       - 'README_template.md'                  # Template README file
       - 'index_template.md'
+      - 'CLOSED_template.md'
       - '.github/workflows/update-readme.yml' # GitHub Actions workflow
   schedule:
     - cron: '0 0 * * *'  # Run daily at midnight UTC
@@ -39,6 +41,7 @@ jobs:
           python-version: '3.12'
           enable-cache: false
 
+      # Validates data.json first. If it is invalid the run stops here and nothing is published.
       - name: Generate README files
         run: uv run generate_readme.py
 

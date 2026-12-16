@@ -1,0 +1,31 @@
+name: Check submitted data
+
+# Runs on every pull request that touches the data. Read-only: it cannot change anything.
+on:
+  pull_request:
+    paths:
+      - 'data.json'
+      - 'closed_opportunities.json'
+      - 'opp_schema.py'
+      - 'generate_readme.py'
+      - '*_template.md'
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Python (via uv)
+        uses: astral-sh/setup-uv@v8.0.0
+        with:
+          python-version: '3.12'
+          enable-cache: false
+
+      # --dry-run checks the data and builds the pages in memory, writing nothing.
+      - name: Validate data and build pages
+        run: uv run generate_readme.py --dry-run
