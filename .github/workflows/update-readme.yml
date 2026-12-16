@@ -11,6 +11,8 @@ on:
       - 'README_template.md'                  # Template README file
       - 'index_template.md'
       - 'CLOSED_template.md'
+      - '_config.yml'                         # Site/theme settings
+      - '_includes/**'                        # Custom site styling
       - '.github/workflows/update-readme.yml' # GitHub Actions workflow
   schedule:
     - cron: '0 0 * * *'  # Run daily at midnight UTC

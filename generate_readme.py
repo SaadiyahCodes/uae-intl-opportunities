@@ -43,7 +43,7 @@ def sort_key(o):
 
 
 def level_cell(o):
-    codes = " ".join(f"`{LEVELS[k][0]}`" for k in LEVELS if k in o["levels"])
+    codes = " · ".join(f"`{LEVELS[k][0]}`" for k in LEVELS if k in o["levels"])
     age = o.get("ageNote")
     return f"{codes}<br><sub>{esc(age)}</sub>" if age else codes
 

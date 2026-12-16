@@ -13,7 +13,7 @@ A comprehensive list of opportunities for students/professionals in UAE as well 
 > [!IMPORTANT]
 > Always verify if there are any fees to enroll/participate.
 
-**➕ [Submit an opportunity](https://github.com/SaadiyahCodes/uae-intl-opportunities/issues/new?template=submit-opportunity.yml)** | **📚 [View Closed Opportunities Archive →](CLOSED.md)**
+**➕ [Submit an opportunity](https://github.com/SaadiyahCodes/uae-intl-opportunities/issues/new?template=submit-opportunity.yml)** &nbsp;·&nbsp; **📚 [View Closed Opportunities Archive →](CLOSED.md)**
 
 ---
 
