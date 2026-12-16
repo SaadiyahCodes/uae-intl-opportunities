@@ -10,7 +10,7 @@ A comprehensive list of opportunities for students/professionals in UAE as well 
 > [!IMPORTANT]
 > Always verify if there are any fees to enroll/participate.
 
-**➕ [Submit an opportunity](https://github.com/SaadiyahCodes/uae-intl-opportunities/issues/new?template=submit-opportunity.yml)** | **📚 [View Closed Opportunities Archive →](CLOSED.md)**
+**➕ [Submit an opportunity](https://github.com/SaadiyahCodes/uae-intl-opportunities/issues/new?template=submit-opportunity.yml)** &nbsp;·&nbsp; **📚 [View Closed Opportunities Archive →](CLOSED.md)**
 
 ---
 
@@ -27,23 +27,23 @@ _25 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [42 Abu Dhabi Bootcamp](https://42abudhabi.ae/) | `UNI` `GRAD` `PROF` | Fellowship / Program | — | Abu Dhabi | Rolling |
-| [AI for Good – Young AI Leaders Community](https://aiforgood.itu.int/) | `UNI` `GRAD`<br><sub>Youth (18–30 typical)</sub> | Volunteer | — | Global | Rolling |
-| [AI Nation - Afaaq [AWS Upskilling Program]](https://www.ea.ae/ai-nation-afaaq-program) | `UNI` `GRAD` `PROF` | Certificate / Course | — | Online | Rolling |
-| [AI Safety Courses (+ Volunteer Projects)](https://www.aisafety.com/self-study) | `UNI` `GRAD` `PROF` | Certificate / Course | — | Online | Rolling |
-| [AWS Cloud Practitioner Essentials](https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/) | `UNI` `GRAD` `PROF` | Certificate / Course | — | Online | Rolling |
-| [Build with K2 Think V2 - Monthly Challenge](https://build.k2think.ai/) | `UNI` `GRAD` `PROF` | Competition | — | Global/UAE | Rolling<br><sub>First deadline - March 10</sub> |
-| [Cercli (YC23) is Hiring](https://careers.cercli.com/cercli) | `GRAD` `PROF` | Job / Internship | — | Dubai | Rolling |
-| [DataKind](https://www.datakind.org/) | `UNI` `GRAD` `PROF` | Volunteer | — | Global (Remote + Chapters) | Rolling |
+| [42 Abu Dhabi Bootcamp](https://42abudhabi.ae/) | `UNI` · `GRAD` · `PROF` | Fellowship / Program | — | Abu Dhabi | Rolling |
+| [AI for Good – Young AI Leaders Community](https://aiforgood.itu.int/) | `UNI` · `GRAD`<br><sub>Youth (18–30 typical)</sub> | Volunteer | — | Global | Rolling |
+| [AI Nation - Afaaq [AWS Upskilling Program]](https://www.ea.ae/ai-nation-afaaq-program) | `UNI` · `GRAD` · `PROF` | Certificate / Course | — | Online | Rolling |
+| [AI Safety Courses (+ Volunteer Projects)](https://www.aisafety.com/self-study) | `UNI` · `GRAD` · `PROF` | Certificate / Course | — | Online | Rolling |
+| [AWS Cloud Practitioner Essentials](https://aws.amazon.com/training/digital/aws-cloud-practitioner-essentials/) | `UNI` · `GRAD` · `PROF` | Certificate / Course | — | Online | Rolling |
+| [Build with K2 Think V2 - Monthly Challenge](https://build.k2think.ai/) | `UNI` · `GRAD` · `PROF` | Competition | — | Global/UAE | Rolling<br><sub>First deadline - March 10</sub> |
+| [Cercli (YC23) is Hiring](https://careers.cercli.com/cercli) | `GRAD` · `PROF` | Job / Internship | — | Dubai | Rolling |
+| [DataKind](https://www.datakind.org/) | `UNI` · `GRAD` · `PROF` | Volunteer | — | Global (Remote + Chapters) | Rolling |
 | [Develop for Good](https://www.developforgood.org/) | `UNI`<br><sub>University Students/Recent Grads</sub> | Volunteer | — | Remote | Rolling |
-| [Free Certified in Cybersecurity by ISC2](https://www.isc2.org/landing/1mcc) | `UNI` `GRAD` `PROF` | Certificate / Course | Free | Online | Rolling |
-| [Free Cybersecurity Courses \| ECCouncil](https://www.eccouncil.org/cybersecurity-exchange/cyber-novice/free-cybersecurity-courses-beginners/) | `HS` `UNI` `GRAD` | Certificate / Course | Free | Online | Rolling |
-| [Free Microsoft Training for Students](https://learn.microsoft.com/en-us/training/student-hub/certifications) | `UNI` `GRAD` | Certificate / Course | Free | Online | Rolling |
-| [Harvard's CS50 Python](https://cs50.harvard.edu/python/) | `HS` `UNI` `GRAD` | Certificate / Course | — | Online | Rolling |
-| [Introduction to Security Principles in Cloud Computing](https://www.skills.google/course_templates/1300?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=73599633) | `UNI` `GRAD` `PROF` | Certificate / Course | — | Online | Rolling |
+| [Free Certified in Cybersecurity by ISC2](https://www.isc2.org/landing/1mcc) | `UNI` · `GRAD` · `PROF` | Certificate / Course | Free | Online | Rolling |
+| [Free Cybersecurity Courses \| ECCouncil](https://www.eccouncil.org/cybersecurity-exchange/cyber-novice/free-cybersecurity-courses-beginners/) | `HS` · `UNI` · `GRAD` | Certificate / Course | Free | Online | Rolling |
+| [Free Microsoft Training for Students](https://learn.microsoft.com/en-us/training/student-hub/certifications) | `UNI` · `GRAD` | Certificate / Course | Free | Online | Rolling |
+| [Harvard's CS50 Python](https://cs50.harvard.edu/python/) | `HS` · `UNI` · `GRAD` | Certificate / Course | — | Online | Rolling |
+| [Introduction to Security Principles in Cloud Computing](https://www.skills.google/course_templates/1300?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=73599633) | `UNI` · `GRAD` · `PROF` | Certificate / Course | — | Online | Rolling |
 | [Kode With Klossy](https://www.kodewithklossy.com/camp) | `HS`<br><sub>13-18</sub> | Fellowship / Program | — | Remote/Onsite | TBD (Spring 2026) |
-| [LabLab.ai Hackathons](https://lablab.ai/) | `UNI` `GRAD` `PROF` | Competition | — | UAE/Virtual | Rolling |
-| [Mentor Me Collective - Grow With Google](https://www.mentormecollective.org/grow-with-google) | `UNI` `GRAD` `PROF` | Fellowship / Program | — | Remote/Global | Rolling |
+| [LabLab.ai Hackathons](https://lablab.ai/) | `UNI` · `GRAD` · `PROF` | Competition | — | UAE/Virtual | Rolling |
+| [Mentor Me Collective - Grow With Google](https://www.mentormecollective.org/grow-with-google) | `UNI` · `GRAD` · `PROF` | Fellowship / Program | — | Remote/Global | Rolling |
 
 </details>
 
@@ -52,8 +52,8 @@ _25 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [Gigs - Home from College](https://www.homefromcollege.com/gigs) | `UNI` `GRAD` | Job / Internship | — | Remote/Global | Rolling |
-| [Mentor Me Collective - Grow With Google](https://www.mentormecollective.org/grow-with-google) | `UNI` `GRAD` `PROF` | Fellowship / Program | — | Remote/Global | Rolling |
+| [Gigs - Home from College](https://www.homefromcollege.com/gigs) | `UNI` · `GRAD` | Job / Internship | — | Remote/Global | Rolling |
+| [Mentor Me Collective - Grow With Google](https://www.mentormecollective.org/grow-with-google) | `UNI` · `GRAD` · `PROF` | Fellowship / Program | — | Remote/Global | Rolling |
 
 </details>
 
@@ -62,8 +62,8 @@ _25 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [Cercli (YC23) is Hiring](https://careers.cercli.com/cercli) | `GRAD` `PROF` | Job / Internship | — | Dubai | Rolling |
-| [PRME Students (UN)](https://www.unprme.org/prme-students/) | `UNI` `GRAD`<br><sub>University Students</sub> | Volunteer | — | Global | Rolling |
+| [Cercli (YC23) is Hiring](https://careers.cercli.com/cercli) | `GRAD` · `PROF` | Job / Internship | — | Dubai | Rolling |
+| [PRME Students (UN)](https://www.unprme.org/prme-students/) | `UNI` · `GRAD`<br><sub>University Students</sub> | Volunteer | — | Global | Rolling |
 
 </details>
 
@@ -72,9 +72,9 @@ _25 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [Art Dubai 2026 Volunteer](https://docs.google.com/presentation/d/1u9nQXo8jfC26qjg9JRVb-gz-3nUdhv90uMKVcz7yX5c/edit?slide=id.g2e1c14f6cee_0_0#slide=id.g2e1c14f6cee_0_0) | `UNI` `GRAD`<br><sub>Depends on Volunteer role</sub> | Volunteer | — | Dubai | Usually April<br><sub>Event runs 15-19 April</sub> |
-| [Gigs - Home from College](https://www.homefromcollege.com/gigs) | `UNI` `GRAD` | Job / Internship | — | Remote/Global | Rolling |
-| [Hala Youth Ambassador](https://docs.google.com/forms/d/e/1FAIpQLScKcVoQECPIKDLMf0VYVi04jy1nHcOorWVW3pry6mvo9ykgKg/viewform) | `UNI` `GRAD`<br><sub>University/Recent grad</sub> | Job / Internship | — | UAE | No deadline listed |
+| [Art Dubai 2026 Volunteer](https://docs.google.com/presentation/d/1u9nQXo8jfC26qjg9JRVb-gz-3nUdhv90uMKVcz7yX5c/edit?slide=id.g2e1c14f6cee_0_0#slide=id.g2e1c14f6cee_0_0) | `UNI` · `GRAD`<br><sub>Depends on Volunteer role</sub> | Volunteer | — | Dubai | Usually April<br><sub>Event runs 15-19 April</sub> |
+| [Gigs - Home from College](https://www.homefromcollege.com/gigs) | `UNI` · `GRAD` | Job / Internship | — | Remote/Global | Rolling |
+| [Hala Youth Ambassador](https://docs.google.com/forms/d/e/1FAIpQLScKcVoQECPIKDLMf0VYVi04jy1nHcOorWVW3pry6mvo9ykgKg/viewform) | `UNI` · `GRAD`<br><sub>University/Recent grad</sub> | Job / Internship | — | UAE | No deadline listed |
 
 </details>
 
@@ -83,8 +83,8 @@ _25 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [AI Safety Courses (+ Volunteer Projects)](https://www.aisafety.com/self-study) | `UNI` `GRAD` `PROF` | Certificate / Course | — | Online | Rolling |
-| [Global Shapers Community](https://www.globalshapers.org/) | `UNI` `GRAD` | Volunteer | — | Global (City-based hubs) | Rolling<br><sub>Hub-dependent</sub> |
+| [AI Safety Courses (+ Volunteer Projects)](https://www.aisafety.com/self-study) | `UNI` · `GRAD` · `PROF` | Certificate / Course | — | Online | Rolling |
+| [Global Shapers Community](https://www.globalshapers.org/) | `UNI` · `GRAD` | Volunteer | — | Global (City-based hubs) | Rolling<br><sub>Hub-dependent</sub> |
 
 </details>
 
@@ -93,7 +93,7 @@ _25 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [ResearchGirl](https://www.researchgirl.org/independent-research) | `HS` `UNI`<br><sub>High School & Undergraduate</sub> | Research | — | Remote | Runs May-Apr |
+| [ResearchGirl](https://www.researchgirl.org/independent-research) | `HS` · `UNI`<br><sub>High School & Undergraduate</sub> | Research | — | Remote | Runs May-Apr |
 
 </details>
 
@@ -102,7 +102,7 @@ _25 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [PRME Students (UN)](https://www.unprme.org/prme-students/) | `UNI` `GRAD`<br><sub>University Students</sub> | Volunteer | — | Global | Rolling |
+| [PRME Students (UN)](https://www.unprme.org/prme-students/) | `UNI` · `GRAD`<br><sub>University Students</sub> | Volunteer | — | Global | Rolling |
 
 </details>
 
@@ -111,11 +111,11 @@ _25 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [AI for Good – Young AI Leaders Community](https://aiforgood.itu.int/) | `UNI` `GRAD`<br><sub>Youth (18–30 typical)</sub> | Volunteer | — | Global | Rolling |
-| [DataKind](https://www.datakind.org/) | `UNI` `GRAD` `PROF` | Volunteer | — | Global (Remote + Chapters) | Rolling |
+| [AI for Good – Young AI Leaders Community](https://aiforgood.itu.int/) | `UNI` · `GRAD`<br><sub>Youth (18–30 typical)</sub> | Volunteer | — | Global | Rolling |
+| [DataKind](https://www.datakind.org/) | `UNI` · `GRAD` · `PROF` | Volunteer | — | Global (Remote + Chapters) | Rolling |
 | [Develop for Good](https://www.developforgood.org/) | `UNI`<br><sub>University Students/Recent Grads</sub> | Volunteer | — | Remote | Rolling |
-| [Global Shapers Community](https://www.globalshapers.org/) | `UNI` `GRAD` | Volunteer | — | Global (City-based hubs) | Rolling<br><sub>Hub-dependent</sub> |
-| [Volunteers.ae](https://www.volunteers.ae/) | `HS` `UNI` `GRAD` `PROF` | Volunteer | — | UAE | Rolling |
+| [Global Shapers Community](https://www.globalshapers.org/) | `UNI` · `GRAD` | Volunteer | — | Global (City-based hubs) | Rolling<br><sub>Hub-dependent</sub> |
+| [Volunteers.ae](https://www.volunteers.ae/) | `HS` · `UNI` · `GRAD` · `PROF` | Volunteer | — | UAE | Rolling |
 
 </details>
 
@@ -124,7 +124,7 @@ _25 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [LunarTech Apprentice Program](https://www.lunartech.ai/our-careers) | `UNI` `GRAD` `PROF`<br><sub>18+</sub> | Job / Internship | — | Global | No deadline listed |
+| [LunarTech Apprentice Program](https://www.lunartech.ai/our-careers) | `UNI` · `GRAD` · `PROF`<br><sub>18+</sub> | Job / Internship | — | Global | No deadline listed |
 
 </details>
 
