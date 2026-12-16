@@ -28,12 +28,12 @@ FIELDS = {
     "Multi-field": "🧩",
 }
 
-# key -> (emoji, label). Order here = order shown in the Level column.
+# key -> (short code shown in the table, label). Order = order in the Level column.
 LEVELS = {
-    "high-school": ("🟢", "High school"),
-    "early-uni": ("🟡", "Early university"),
-    "advanced-uni": ("🟠", "Advanced uni / recent grad"),
-    "professional": ("🔴", "Professional"),
+    "high-school": ("HS", "High school"),
+    "early-uni": ("UNI", "Early university"),
+    "advanced-uni": ("GRAD", "Advanced uni / recent grad"),
+    "professional": ("PROF", "Professional"),
 }
 
 TYPES = [

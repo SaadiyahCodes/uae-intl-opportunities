@@ -43,9 +43,9 @@ def sort_key(o):
 
 
 def level_cell(o):
-    icons = "".join(LEVELS[k][0] for k in LEVELS if k in o["levels"])
+    codes = " ".join(f"`{LEVELS[k][0]}`" for k in LEVELS if k in o["levels"])
     age = o.get("ageNote")
-    return f"{icons}<br><sub>{esc(age)}</sub>" if age else icons
+    return f"{codes}<br><sub>{esc(age)}</sub>" if age else codes
 
 
 def deadline_cell(o):
@@ -121,7 +121,7 @@ def build_tables(data, today):
     opps = data["opportunities"]
     parts = []
 
-    legend = " · ".join(f"{emoji} {label}" for emoji, label in LEVELS.values())
+    legend = " · ".join(f"`{code}` {label}" for code, label in LEVELS.values())
     parts.append(f"**Level guide:** {legend}\n")
     parts.append(f"_{len(opps)} active opportunities. Open a folder below to browse by field._\n")
 

@@ -1,4 +1,8 @@
-remote_theme: abhinavs/moonwalk
+# The theme is pinned to 0.1.0 ON PURPOSE.
+# Newer moonwalk versions use the Sass "@use" syntax, which GitHub Pages' Jekyll cannot
+# compile, so the site loses all its styling. Only change this if you build the site with
+# your own Jekyll setup instead of actions/jekyll-build-pages.
+remote_theme: abhinavs/moonwalk@0.1.0
 
 theme_config:
   appearance: "auto"      # can be "light", "dark" or "auto"

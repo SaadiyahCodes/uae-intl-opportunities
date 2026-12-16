@@ -63,12 +63,12 @@ If `deadline` is `null`, add `"rolling": true` or a `deadlineNote` so readers kn
 
 ### Levels
 
-| Level | Who it suits | Examples |
+| Shown on the site as | Who it suits | Examples |
 | --- | --- | --- |
-| 🟢 `high-school` | School students | MUN, student orgs, Kode With Klossy |
-| 🟡 `early-uni` | Freshers / first and second years | Fellowships, hackathons, unpaid internships, Develop for Good |
-| 🟠 `advanced-uni` | Upper-year students, recent grads | Research programs, competitive internships |
-| 🔴 `professional` | Working professionals | Professional certifications, jobs |
+| `HS` = `high-school` | School students | MUN, student orgs, Kode With Klossy |
+| `UNI` = `early-uni` | Freshers / first and second years | Fellowships, hackathons, unpaid internships, Develop for Good |
+| `GRAD` = `advanced-uni` | Upper-year students, recent grads | Research programs, competitive internships |
+| `PROF` = `professional` | Working professionals | Professional certifications, jobs |
 
 An opportunity can have more than one level. When unsure, pick the ones that fit and mention eligibility in `ageNote`.
 
