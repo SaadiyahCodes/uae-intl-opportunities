@@ -21,7 +21,7 @@ A comprehensive list of opportunities for students/professionals in UAE as well 
 
 **Level guide:** `HS` High school · `UNI` Early university · `GRAD` Advanced uni / recent grad · `PROF` Professional
 
-_25 active opportunities. Open a folder below to browse by field._
+_26 active opportunities. Open a folder below to browse by field._
 
 ## Browse by field
 
@@ -123,10 +123,11 @@ _25 active opportunities. Open a folder below to browse by field._
 </details>
 
 <details markdown="1">
-<summary><b>🧩 Multi-field</b> (1)</summary>
+<summary><b>🧩 Multi-field</b> (2)</summary>
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
+| [STEAM4CHANGE Yalla Success](https://docs.google.com/forms/d/e/1FAIpQLSc1GSWi-92FY8kjPsRRcKft21z8qt9fYjZVwLj_42kjBGeXFg/viewform) | `HS` · `UNI` | Volunteer | Free | Remote | 31 Jan 2027 |
 | [LunarTech Apprentice Program](https://www.lunartech.ai/our-careers) | `UNI` · `GRAD` · `PROF`<br><sub>18+</sub> | Job / Internship | — | Global | No deadline listed |
 
 </details>
