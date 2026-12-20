@@ -21,7 +21,7 @@ A comprehensive list of opportunities for students/professionals in UAE as well 
 
 **Level guide:** `HS` High school · `UNI` Early university · `GRAD` Advanced uni / recent grad · `PROF` Professional
 
-_26 active opportunities. Open a folder below to browse by field._
+_24 active opportunities. Open a folder below to browse by field._
 
 ## Browse by field
 
@@ -30,7 +30,7 @@ _26 active opportunities. Open a folder below to browse by field._
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [42 Abu Dhabi Bootcamp](https://42abudhabi.ae/) | `UNI` · `GRAD` · `PROF` | Fellowship / Program | — | Abu Dhabi | Rolling |
+| [42 Abu Dhabi Bootcamp](https://42abudhabi.ae/) | `UNI` · `GRAD` | Fellowship / Program | Free | Abu Dhabi | Rolling |
 | [AI for Good – Young AI Leaders Community](https://aiforgood.itu.int/) | `UNI` · `GRAD`<br><sub>Youth (18–30 typical)</sub> | Volunteer | — | Global | Rolling |
 | [AI Nation - Afaaq [AWS Upskilling Program]](https://www.ea.ae/ai-nation-afaaq-program) | `UNI` · `GRAD` · `PROF` | Certificate / Course | — | Online | Rolling |
 | [AI Safety Courses (+ Volunteer Projects)](https://www.aisafety.com/self-study) | `UNI` · `GRAD` · `PROF` | Certificate / Course | — | Online | Rolling |
@@ -44,7 +44,7 @@ _26 active opportunities. Open a folder below to browse by field._
 | [Free Microsoft Training for Students](https://learn.microsoft.com/en-us/training/student-hub/certifications) | `UNI` · `GRAD` | Certificate / Course | Free | Online | Rolling |
 | [Harvard's CS50 Python](https://cs50.harvard.edu/python/) | `HS` · `UNI` · `GRAD` | Certificate / Course | — | Online | Rolling |
 | [Introduction to Security Principles in Cloud Computing](https://www.skills.google/course_templates/1300?catalog_rank=%7B%22rank%22%3A1%2C%22num_filters%22%3A0%2C%22has_search%22%3Atrue%7D&search_id=73599633) | `UNI` · `GRAD` · `PROF` | Certificate / Course | — | Online | Rolling |
-| [Kode With Klossy](https://www.kodewithklossy.com/camp) | `HS`<br><sub>13-18</sub> | Fellowship / Program | — | Remote/Onsite | TBD (Spring 2026) |
+| [Kode With Klossy](https://www.kodewithklossy.com/camp) | `HS`<br><sub>13-18</sub> | Fellowship / Program | Free | Remote/Onsite | TBD (Spring 2026) |
 | [LabLab.ai Hackathons](https://lablab.ai/) | `UNI` · `GRAD` · `PROF` | Competition | — | UAE/Virtual | Rolling |
 | [Mentor Me Collective - Grow With Google](https://www.mentormecollective.org/grow-with-google) | `UNI` · `GRAD` · `PROF` | Fellowship / Program | — | Remote/Global | Rolling |
 
@@ -71,13 +71,12 @@ _26 active opportunities. Open a folder below to browse by field._
 </details>
 
 <details markdown="1">
-<summary><b>🎨 Marketing/Media</b> (3)</summary>
+<summary><b>🎨 Marketing/Media</b> (2)</summary>
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
-| [Art Dubai 2026 Volunteer](https://docs.google.com/presentation/d/1u9nQXo8jfC26qjg9JRVb-gz-3nUdhv90uMKVcz7yX5c/edit?slide=id.g2e1c14f6cee_0_0#slide=id.g2e1c14f6cee_0_0) | `UNI` · `GRAD`<br><sub>Depends on Volunteer role</sub> | Volunteer | — | Dubai | Usually April<br><sub>Event runs 15-19 April</sub> |
 | [Gigs - Home from College](https://www.homefromcollege.com/gigs) | `UNI` · `GRAD` | Job / Internship | — | Remote/Global | Rolling |
-| [Hala Youth Ambassador](https://docs.google.com/forms/d/e/1FAIpQLScKcVoQECPIKDLMf0VYVi04jy1nHcOorWVW3pry6mvo9ykgKg/viewform) | `UNI` · `GRAD`<br><sub>University/Recent grad</sub> | Job / Internship | — | UAE | No deadline listed |
+| [Hala Youth Ambassador](https://docs.google.com/forms/d/e/1FAIpQLScKcVoQECPIKDLMf0VYVi04jy1nHcOorWVW3pry6mvo9ykgKg/viewform) | `UNI`<br><sub>University/Recent grad</sub> | Job / Internship | — | UAE | No deadline listed |
 
 </details>
 
@@ -123,12 +122,11 @@ _26 active opportunities. Open a folder below to browse by field._
 </details>
 
 <details markdown="1">
-<summary><b>🧩 Multi-field</b> (2)</summary>
+<summary><b>🧩 Multi-field</b> (1)</summary>
 
 | Name | Level | Type | Cost | Location | Deadline |
 | ------- | ------- | ------- | ------- | ------- | ------- |
 | [STEAM4CHANGE Yalla Success](https://docs.google.com/forms/d/e/1FAIpQLSc1GSWi-92FY8kjPsRRcKft21z8qt9fYjZVwLj_42kjBGeXFg/viewform) | `HS` · `UNI` | Volunteer | Free | Remote | 31 Jan 2027 |
-| [LunarTech Apprentice Program](https://www.lunartech.ai/our-careers) | `UNI` · `GRAD` · `PROF`<br><sub>18+</sub> | Job / Internship | — | Global | No deadline listed |
 
 </details>
 

@@ -1,5 +1,23 @@
 [
   {
+    "name": "Art Dubai 2026 Volunteer",
+    "url": "https://docs.google.com/presentation/d/1u9nQXo8jfC26qjg9JRVb-gz-3nUdhv90uMKVcz7yX5c/edit?slide=id.g2e1c14f6cee_0_0#slide=id.g2e1c14f6cee_0_0",
+    "fields": [
+      "Marketing/Media"
+    ],
+    "levels": [
+      "early-uni",
+      "advanced-uni"
+    ],
+    "type": "Volunteer",
+    "cost": "Unknown",
+    "location": "Dubai",
+    "ageNote": "Depends on Volunteer role",
+    "deadline": "2026-04-19",
+    "deadlineNote": "Event runs 15-19 April",
+    "closedDate": "2026-04-19"
+  },
+  {
     "name": "AI4ALL Ignite Summer 2026",
     "url": "https://ai-4-all.org/ai4all-ignite/",
     "fields": [

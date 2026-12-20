@@ -32,6 +32,7 @@ _Sorted by which comes up next._
 
 | Name | Type | Location | Last closed |
 | ------- | ------- | ------- | ------- |
+| [Art Dubai 2026 Volunteer](https://docs.google.com/presentation/d/1u9nQXo8jfC26qjg9JRVb-gz-3nUdhv90uMKVcz7yX5c/edit?slide=id.g2e1c14f6cee_0_0#slide=id.g2e1c14f6cee_0_0) | Volunteer | Dubai | 2026-04-19 |
 | [AI4ALL Ignite Summer 2026](https://ai-4-all.org/ai4all-ignite/) | Fellowship / Program | Virtual/Global | 2026-04-13 |
 | [Odoo Buildathon](https://docs.google.com/forms/d/e/1FAIpQLSf24sZu2HiIy0W0-07LFZIiuxKSutX1BM2c-yNzjSS4l5mkmg/viewform) | Competition | UAE/Virtual | 2026-04-07 |
 | [ADIA Lab Internships](https://jobs.adia.ae/_/j/68F3B45AD3/) | Job / Internship | UAE | 2026-04-03 |
