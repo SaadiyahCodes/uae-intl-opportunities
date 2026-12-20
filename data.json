@@ -15,10 +15,8 @@
       "cost": "Unknown",
       "location": "Dubai",
       "ageNote": "Depends on Volunteer role",
-      "deadline": null,
-      "deadlineNote": "Event runs 15-19 April",
-      "recurring": true,
-      "typicalMonth": "April"
+      "deadline": "2026-04-19",
+      "deadlineNote": "Event runs 15-19 April"
     },
     {
       "name": "STEAM4CHANGE Yalla Success",
@@ -144,31 +142,12 @@
         "Marketing/Media"
       ],
       "levels": [
-        "early-uni",
-        "advanced-uni"
+        "early-uni"
       ],
       "type": "Job / Internship",
       "cost": "Unknown",
       "location": "UAE",
       "ageNote": "University/Recent grad",
-      "deadline": null,
-      "deadlineNote": "No deadline listed"
-    },
-    {
-      "name": "LunarTech Apprentice Program",
-      "url": "https://www.lunartech.ai/our-careers",
-      "fields": [
-        "Multi-field"
-      ],
-      "levels": [
-        "early-uni",
-        "advanced-uni",
-        "professional"
-      ],
-      "type": "Job / Internship",
-      "cost": "Unknown",
-      "location": "Global",
-      "ageNote": "18+",
       "deadline": null,
       "deadlineNote": "No deadline listed"
     },
@@ -182,7 +161,7 @@
         "high-school"
       ],
       "type": "Fellowship / Program",
-      "cost": "Unknown",
+      "cost": "Free",
       "location": "Remote/Onsite",
       "ageNote": "13-18",
       "deadline": null,
@@ -197,11 +176,10 @@
       ],
       "levels": [
         "early-uni",
-        "advanced-uni",
-        "professional"
+        "advanced-uni"
       ],
       "type": "Fellowship / Program",
-      "cost": "Unknown",
+      "cost": "Free",
       "location": "Abu Dhabi",
       "deadline": null,
       "rolling": true
@@ -218,7 +196,6 @@
         "advanced-uni"
       ],
       "type": "Job / Internship",
-      "cost": "Unknown",
       "location": "Remote/Global",
       "deadline": null,
       "rolling": true
